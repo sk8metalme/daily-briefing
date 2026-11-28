@@ -474,3 +474,8 @@
 | 2026-11-28 | Logbook of a Spec-Driven Developer | https://dev.to/sidiar/logbook-of-a-spec-driven-developer-pcm |
 | 2026-11-28 | Route every Claude Code message to the right model with Jev | https://www.pulumi.com/blog/route-every-claude-code-message-to-the-right-model-with-jev/ |
 | 2026-11-28 | Spec-Driven Development: A Spec-First Approach to AI-Native Engineering | https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/ |
+| 2026-11-29 | Agentic automation in practice: putting standard engineering work on autopilot | https://www.atlassian.com/blog/development/agentic-automation-in-practice-putting-standard-engineering-work-on-autopilot |
+| 2026-11-29 | Why faster coding isn't making delivery any faster | https://redhat.com/en/blog/why-faster-coding-isnt-making-delivery-any-faster |
+| 2026-11-29 | Building an Internal Coding Agent at Zup: Lessons and Open Questions | https://arxiv.org/abs/2604.09805 |
+| 2026-11-29 | Using Jev to Guard AI Coding Agents Against Destructive Commands | https://jonathansblog.co.uk/using-jev-to-guard-ai-coding-agents-destructive-commands |
+| 2026-11-29 | Orchestrate a team of agents to reduce on-call burden | https://leaddev.com/software-quality/orchestrate-a-team-of-agents-to-reduce-on-call-burden |
