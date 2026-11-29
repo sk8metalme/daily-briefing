@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="migr-title migr-desc">
+  <title id="migr-title">AI 移行タスクの信頼度分類</title>
+  <desc id="migr-desc">横軸は検証の手がかり（テストカバレッジと型情報）、縦軸は変更の意味的な複雑さ。左下の機械的変更かつ検証が厚い領域は AI 主導、右上の意味的に複雑で検証が薄い領域は手作業主導、その間は AI と重いレビューの併用となる。</desc>
+
+  <rect x="0" y="0" width="720" height="440" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 軸 -->
+  <path d="M 96 360 H 664" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <path d="M 96 360 V 40" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <path d="M 380 40 V 360" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 96 200 H 664" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- 右下: AI 主導（アクセント） -->
+  <rect x="396" y="216" width="252" height="128" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <!-- 左上: 手作業主導（アクセント） -->
+  <rect x="112" y="56" width="252" height="128" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <!-- 他2象限: AI + 重いレビュー -->
+  <rect x="396" y="56" width="252" height="128" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="112" y="216" width="252" height="128" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <g font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)" font-size="14">
+    <text x="128" y="84">低信頼: 手作業主導</text>
+    <text x="412" y="84">中信頼: AI＋重いレビュー</text>
+    <text x="128" y="244">中信頼: AI＋重いレビュー</text>
+    <text x="412" y="244">高信頼: AI 主導</text>
+  </g>
+  <g font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)" font-size="11">
+    <text x="128" y="112">アーキテクチャ再編</text>
+    <text x="128" y="132">規制ドメインのロジック</text>
+    <text x="128" y="152">カバレッジ 50% 未満</text>
+    <text x="412" y="112">意味の複雑な API 変更</text>
+    <text x="412" y="132">型付きの業務ロジック</text>
+    <text x="412" y="152">（テストは厚い）</text>
+    <text x="128" y="272">型なし言語の一括変換</text>
+    <text x="128" y="292">汚れたレガシーの</text>
+    <text x="128" y="312">言語バージョン更新</text>
+    <text x="412" y="272">公式 codemod のある更新</text>
+    <text x="412" y="292">テストフレームワーク移行</text>
+    <text x="412" y="312">型付きコードの一括 rename</text>
+  </g>
+
+  <g font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)" font-size="12">
+    <text x="380" y="388" text-anchor="middle">検証の手がかり（テストカバレッジ・型情報）→ 厚い</text>
+    <text x="40" y="200" text-anchor="middle" transform="rotate(-90 40 200)">変更の意味的複雑さ → 高い</text>
+  </g>
+
+  <text x="16" y="428" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">強調＝両極の象限。記事の3段階分類を2軸に配置したもの（配置は本ブリーフィングの解釈）。出典: Tian Pan</text>
+</svg>

@@ -479,3 +479,8 @@
 | 2026-11-29 | Building an Internal Coding Agent at Zup: Lessons and Open Questions | https://arxiv.org/abs/2604.09805 |
 | 2026-11-29 | Using Jev to Guard AI Coding Agents Against Destructive Commands | https://jonathansblog.co.uk/using-jev-to-guard-ai-coding-agents-destructive-commands |
 | 2026-11-29 | Orchestrate a team of agents to reduce on-call burden | https://leaddev.com/software-quality/orchestrate-a-team-of-agents-to-reduce-on-call-burden |
+| 2026-11-30 | Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents | https://arxiv.org/abs/2610.32578 |
+| 2026-11-30 | Should an AI agent fix your vulnerable dependencies? When to let it, when to gate it | https://blog.codacy.com/should-an-ai-agent-fix-your-vulnerable-dependencies |
+| 2026-11-30 | AI-Assisted Codebase Migration at Scale: Automating the Upgrades Nobody Wants to Touch | https://tianpan.co/blog/2026/04/17/ai-codebase-migration-agents-scale |
+| 2026-11-30 | Where a decision model fits in enterprise service workflows | https://www.humintlabs.com.au/blog/typesafe-jev-decision-model |
+| 2026-11-30 | What Changes for Engineering Managers When Engineers Have Agents | https://codeaholicguy.substack.com/p/what-changes-for-engineering-managers |
