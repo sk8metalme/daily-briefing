@@ -484,3 +484,8 @@
 | 2026-11-30 | AI-Assisted Codebase Migration at Scale: Automating the Upgrades Nobody Wants to Touch | https://tianpan.co/blog/2026/04/17/ai-codebase-migration-agents-scale |
 | 2026-11-30 | Where a decision model fits in enterprise service workflows | https://www.humintlabs.com.au/blog/typesafe-jev-decision-model |
 | 2026-11-30 | What Changes for Engineering Managers When Engineers Have Agents | https://codeaholicguy.substack.com/p/what-changes-for-engineering-managers |
+| 2026-12-01 | Building an AI agent for smarter, less painful alert triage | https://cribl.io/blog/building-an-ai-agent-for-smarter-less-painful-alert-triage/ |
+| 2026-12-01 | How I Built an AI-Assisted Dependency Vulnerability Fixer | https://sahansera.dev/most-dependency-vulnerability-remediation-is-a-packaging-problem/ |
+| 2026-12-01 | An analysis of Jev: Faster and cheaper, but watch the accuracy | https://amplitude.com/blog/jev-analysis |
+| 2026-12-01 | Spec-Driven, AI-Assisted, Test-Validated — A Practitioner's Account | https://dev.to/kadetr/spec-driven-ai-assisted-test-validated-a-practitioners-account-3gd4 |
+| 2026-12-01 | AI-Native Engineering: The Painful Bet That Paid Off | https://salesteq.com/blog/ai-native-engineering-the-painful-bet-that-paid-off |

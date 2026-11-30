@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="depfix-title depfix-desc">
+  <title id="depfix-title">依存関係脆弱性修正のファネル</title>
+  <desc id="depfix-desc">スキャナの検出から、分類、パッチ生成、検証通過、PR 作成、マージ、スキャナでの解消確認までを段階ごとに絞り込むファネル。決定的スクリプトでバックログの約7割を処理し、エージェントは例外に限る。スキャナでの解消確認までを修正完了と数える。</desc>
+
+  <rect x="0" y="0" width="720" height="420" fill="var(--fig-paper, #ffffff)"/>
+
+  <g font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">
+    <rect x="60" y="24" width="440" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="280" y="52" text-anchor="middle">検出（約50件 / 20リポジトリ）</text>
+
+    <rect x="88" y="80" width="384" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="280" y="108" text-anchor="middle">分類: 機械的に直せる / 判断が要る</text>
+
+    <rect x="116" y="136" width="328" height="44" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+    <text x="280" y="164" text-anchor="middle">パッチ生成（スクリプト優先）</text>
+
+    <rect x="144" y="192" width="272" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="280" y="220" text-anchor="middle">検証通過</text>
+
+    <rect x="172" y="248" width="216" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="280" y="276" text-anchor="middle">PR 作成 → マージ</text>
+
+    <rect x="200" y="304" width="160" height="44" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+    <text x="280" y="332" text-anchor="middle">スキャナで解消確認</text>
+  </g>
+
+  <g font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">
+    <path d="M 512 108 H 540" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="548" y="104">約85%は修正版が既知</text>
+    <text x="548" y="120">遅延の原因は調整コスト</text>
+    <path d="M 456 164 H 540" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="548" y="160">約70%は決定的</text>
+    <text x="548" y="176">スクリプトで足りる見込み</text>
+    <path d="M 372 332 H 540" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+    <text x="548" y="328">ここまで来て</text>
+    <text x="548" y="344">初めて「修正済み」</text>
+  </g>
+
+  <g font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">
+    <text x="60" y="392">各段の件数と脱落理由を記録する（記事は段階のみ示し、件数は公表していない）</text>
+  </g>
+</svg>
