@@ -489,3 +489,8 @@
 | 2026-12-01 | An analysis of Jev: Faster and cheaper, but watch the accuracy | https://amplitude.com/blog/jev-analysis |
 | 2026-12-01 | Spec-Driven, AI-Assisted, Test-Validated — A Practitioner's Account | https://dev.to/kadetr/spec-driven-ai-assisted-test-validated-a-practitioners-account-3gd4 |
 | 2026-12-01 | AI-Native Engineering: The Painful Bet That Paid Off | https://salesteq.com/blog/ai-native-engineering-the-painful-bet-that-paid-off |
+| 2026-12-02 | Review is the bottleneck now: How we let AI approve pull requests (safely) | https://rewind.com/blog/ai-approve-pull-requests-safely/ |
+| 2026-12-02 | Shipping 100+ PRs to production in a week | https://lethain.com/passing-100-prs-in-a-week/ |
+| 2026-12-02 | Navigating AI vulnerability discovery and achieving operational resilience with automation | https://www.redhat.com/en/blog/navigating-ai-vulnerability-discovery-and-achieving-operational-resilience-automation |
+| 2026-12-02 | Jev Engineering: LLM Writes, Jev Decides, Code Acts [2026] | https://www.aibuilderclub.com/blog/jev-engineering-guide |
+| 2026-12-02 | We went looking for decisions a model should make. Mostly we found rules. | https://tallyfy.com/engineering-decisions-mostly-rules/ |
