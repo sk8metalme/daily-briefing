@@ -494,3 +494,8 @@
 | 2026-12-02 | Navigating AI vulnerability discovery and achieving operational resilience with automation | https://www.redhat.com/en/blog/navigating-ai-vulnerability-discovery-and-achieving-operational-resilience-automation |
 | 2026-12-02 | Jev Engineering: LLM Writes, Jev Decides, Code Acts [2026] | https://www.aibuilderclub.com/blog/jev-engineering-guide |
 | 2026-12-02 | We went looking for decisions a model should make. Mostly we found rules. | https://tallyfy.com/engineering-decisions-mostly-rules/ |
+| 2026-12-03 | Coding Agents Made Us Faster, but the Software Factory Made Us Ship. | https://superplane.com/blog/coding-agents-made-us-faster-software-factory-made-us-ship/ |
+| 2026-12-03 | AI Coding Made Code Review the Bottleneck | https://yuvalyeret.com/blog/ai-coding-made-code-review-the-bottleneck/ |
+| 2026-12-03 | The Agent Took the Page. Someone Still Has to Approve the Rollback. | https://stepto.net/blog/ai-sre-agents-on-call-incident-response-2026 |
+| 2026-12-03 | AI-coding agents kill team collaboration | https://leaddev.com/ai/ai-coding-agents-kill-team-collaboration |
+| 2026-12-03 | What Can't Jev Decide? Probing the Limits of One-Pass Decision Models | https://arxiv.org/abs/2610.24929 |
