@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img"
+     aria-labelledby="hat-title hat-desc">
+  <title id="hat-title">人間とエージェントの協働を設計する4つのレイヤー</title>
+  <desc id="hat-desc">下から作業・共有コンテキスト・調整・ガバナンスの4層。各層に典型的な失敗例を右側に置き、エージェントは想起・集約・分析、人間は解釈・優先順位付け・判断を担う境界を示す</desc>
+
+  <rect x="0" y="0" width="720" height="400" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 役割の境界（左の縦帯） -->
+  <rect x="24" y="40" width="112" height="132" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="80" y="96" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">人間が持つ</text>
+  <text x="80" y="120" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">解釈・優先順位</text>
+  <text x="80" y="136" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">判断・説明責任</text>
+
+  <rect x="24" y="188" width="112" height="132" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="244" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">エージェント</text>
+  <text x="80" y="268" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">想起・集約</text>
+  <text x="80" y="284" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">分析</text>
+
+  <!-- レイヤースタック（上が統治、下が作業） -->
+  <rect x="152" y="40" width="240" height="60" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="272" y="66" text-anchor="middle" font-size="14"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">ガバナンス層</text>
+  <text x="272" y="86" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">自動化してよい判断と責任者</text>
+
+  <rect x="152" y="112" width="240" height="60" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="272" y="138" text-anchor="middle" font-size="14"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">調整層</text>
+  <text x="272" y="158" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">スタンドアップ・計画・設計レビュー</text>
+
+  <rect x="152" y="188" width="240" height="60" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="272" y="214" text-anchor="middle" font-size="14"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">共有コンテキスト層</text>
+  <text x="272" y="234" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">ドキュメント・ADR・Runbook</text>
+
+  <rect x="152" y="260" width="240" height="60" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="272" y="286" text-anchor="middle" font-size="14"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">作業層</text>
+  <text x="272" y="306" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">人・サブチーム・エージェントの担当範囲</text>
+
+  <!-- 失敗例（右列、各層に水平に対応） -->
+  <path d="M 392 70 H 420" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <path d="M 392 142 H 420" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <path d="M 392 218 H 420" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <path d="M 392 290 H 420" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <text x="428" y="66" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">「低リスク」設定変更を自動マージ</text>
+  <text x="428" y="82" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">→ レビューを迂回して障害</text>
+  <text x="428" y="138" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">全チケットを網羅する日次ダイジェスト</text>
+  <text x="428" y="154" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">→ 誰も読まなくなる</text>
+  <text x="428" y="214" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">古い Runbook を引用した障害サマリ</text>
+  <text x="428" y="230" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">→ 誤った手順が広まる</text>
+  <text x="428" y="286" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">人とエージェントが同じテストを生成</text>
+  <text x="428" y="302" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">→ 重複と死角が同時に生まれる</text>
+
+  <!-- 凡例 -->
+  <rect x="152" y="352" width="16" height="12" rx="2"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="176" y="362" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">最も事故が重い層</text>
+  <rect x="320" y="352" width="16" height="12" rx="2"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="344" y="362" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">層 / 右列は記事中の失敗例</text>
+</svg>

@@ -499,3 +499,8 @@
 | 2026-12-03 | The Agent Took the Page. Someone Still Has to Approve the Rollback. | https://stepto.net/blog/ai-sre-agents-on-call-incident-response-2026 |
 | 2026-12-03 | AI-coding agents kill team collaboration | https://leaddev.com/ai/ai-coding-agents-kill-team-collaboration |
 | 2026-12-03 | What Can't Jev Decide? Probing the Limits of One-Pass Decision Models | https://arxiv.org/abs/2610.24929 |
+| 2026-12-04 | Your Next Bottleneck Is Code Review | https://www.techempower.com/blog/2026/11/10/your-next-bottleneck-is-code-review/ |
+| 2026-12-04 | What happens when an AI agent forgets where the code came from? | https://www.blackduck.com/blog/ai-agent-forgets-where-the-code-came-from.html |
+| 2026-12-04 | Spec-Driven Development with AI Agents: Lessons Learned | https://ajagara.com/en/blog/spec-driven-development-bilanz/ |
+| 2026-12-04 | Jev vs LLM: When to Use a Decision Model Instead of Generating Text | https://openrouter.ai/blog/tutorials/jev-vs-llm-when-to-use-each/ |
+| 2026-12-04 | Designing human-agent engineering teams | https://leaddev.com/ai/designing-human-agent-engineering-teams |
