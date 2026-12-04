@@ -504,3 +504,8 @@
 | 2026-12-04 | Spec-Driven Development with AI Agents: Lessons Learned | https://ajagara.com/en/blog/spec-driven-development-bilanz/ |
 | 2026-12-04 | Jev vs LLM: When to Use a Decision Model Instead of Generating Text | https://openrouter.ai/blog/tutorials/jev-vs-llm-when-to-use-each/ |
 | 2026-12-04 | Designing human-agent engineering teams | https://leaddev.com/ai/designing-human-agent-engineering-teams |
+| 2026-12-05 | Who Owns the Bad Patch? Agentic Auto-Remediation Accountability | https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/11/CSA_research_note_agentic_autofix_remediation_accountability_20261115-csa-styled.pdf |
+| 2026-12-05 | Auto-diagnosing Kubernetes alerts with HolmesGPT and CNCF tools | https://www.cncf.io/blog/2026/04/21/auto-diagnosing-kubernetes-alerts-with-holmesgpt-and-cncf-tools/ |
+| 2026-12-05 | Runbooks + RAG: How I Gave My AI SRE Agent the Context It Was Missing | https://hackernoon.com/runbooks-rag-how-i-gave-my-ai-sre-agent-the-context-it-was-missing |
+| 2026-12-05 | Where does Jev fit in an AI agent loop? | https://vercel.com/i/jev-agent-control |
+| 2026-12-05 | Spec Driven Development as a Standard | https://ministryofprogramming.com/blog/spec-driven-development-as-a-standard |
