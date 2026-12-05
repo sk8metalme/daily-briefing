@@ -509,3 +509,8 @@
 | 2026-12-05 | Runbooks + RAG: How I Gave My AI SRE Agent the Context It Was Missing | https://hackernoon.com/runbooks-rag-how-i-gave-my-ai-sre-agent-the-context-it-was-missing |
 | 2026-12-05 | Where does Jev fit in an AI agent loop? | https://vercel.com/i/jev-agent-control |
 | 2026-12-05 | Spec Driven Development as a Standard | https://ministryofprogramming.com/blog/spec-driven-development-as-a-standard |
+| 2026-12-06 | From Code Review to Code Critique: Intent, Drift, and Spotlight for AI-Generated Diffs at Scale | https://arxiv.org/abs/2607.29516 |
+| 2026-12-06 | CVE reachability with an LLM and a code graph | https://dev.to/margoneto/cve-reachability-with-an-llm-and-a-code-graph-cl0 |
+| 2026-12-06 | Building an Internal Developer Platform with Artificial Intelligence | https://www.infoq.com/news/2026/09/platform-artificial-intelligence/ |
+| 2026-12-06 | Top AI Coding Agent Security Resources, December 2026 | https://adversa.ai/blog/top-ai-coding-agent-security-resources-december-2026/ |
+| 2026-12-06 | Typed Decision Models: An Early Evidence Audit and Evaluation Checklist | https://arxiv.org/abs/2609.32160 |
