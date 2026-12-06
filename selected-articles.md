@@ -514,3 +514,8 @@
 | 2026-12-06 | Building an Internal Developer Platform with Artificial Intelligence | https://www.infoq.com/news/2026/09/platform-artificial-intelligence/ |
 | 2026-12-06 | Top AI Coding Agent Security Resources, December 2026 | https://adversa.ai/blog/top-ai-coding-agent-security-resources-december-2026/ |
 | 2026-12-06 | Typed Decision Models: An Early Evidence Audit and Evaluation Checklist | https://arxiv.org/abs/2609.32160 |
+| 2026-12-07 | How Agent HAL has become a core part of how Checkout.com ships software | https://www.checkout.com/blog/how-agent-hal-ships-software-checkout-com |
+| 2026-12-07 | Teaching an Agent to Triage Flaky Tests — and to Know When Not To | https://dev.to/cypress/teaching-an-agent-to-triage-flaky-tests-and-to-know-when-not-to-jnh |
+| 2026-12-07 | AI's "overnight" solution for our flaky tests took two weeks to adopt | https://thoughtbot.com/blog/what-it-took-to-use-this-overnight-ai-solution |
+| 2026-12-07 | Auto-approve tool calls with eve and Jev | https://vercel.com/kb/guide/auto-approve-tool-calls-eve-jev |
+| 2026-12-07 | Building AI-Native Engineering Teams: The Question Behind Ameya's ELC Keynote | https://larridin.com/blog/ai-native-engineering-playbook |
