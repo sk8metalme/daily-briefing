@@ -519,3 +519,8 @@
 | 2026-12-07 | AI's "overnight" solution for our flaky tests took two weeks to adopt | https://thoughtbot.com/blog/what-it-took-to-use-this-overnight-ai-solution |
 | 2026-12-07 | Auto-approve tool calls with eve and Jev | https://vercel.com/kb/guide/auto-approve-tool-calls-eve-jev |
 | 2026-12-07 | Building AI-Native Engineering Teams: The Question Behind Ameya's ELC Keynote | https://larridin.com/blog/ai-native-engineering-playbook |
+| 2026-12-08 | Your engineers got twice as fast. Your lead time only moved 4% | https://leaddev.com/velocity/your-engineers-got-twice-as-fast-your-lead-time-only-moved-4 |
+| 2026-12-08 | How We Ship 60% Faster with AI Coding Agents | https://boldsign.com/blogs/ship-faster-with-ai-coding-agents/ |
+| 2026-12-08 | Writing the Code Got Cheap. Landing It Did Not. What a Fleet of Coding Agents Actually Costs to Run | https://stepto.net/blog/parallel-coding-agent-fleets-merge-bottleneck-2026 |
+| 2026-12-08 | AI Coding Agents Write 2.7x More Vulnerable Code by Default | https://www.arnica.io/blog/ai-coding-agents-security-benchmark |
+| 2026-12-08 | Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success | https://arxiv.org/abs/2610.24649 |

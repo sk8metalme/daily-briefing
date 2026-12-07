@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="f08-1-title f08-1-desc">
+  <title id="f08-1-title">セキュリティ規則の有無による脆弱なコードの割合</title>
+  <desc id="f08-1-desc">Arnica のベンチマーク。規則なしと規則ありで、セキュリティ判断を誤った割合を比べた棒グラフ。全体 47% から 17%、規則を調整していない OSS アプリ 58% から 32%、規則を調整した本番スタイルのアプリ 35% から 2%。全体の規則ありの棒を強調している。</desc>
+  <rect x="0" y="0" width="640" height="360" fill="var(--fig-paper, #ffffff)"/>
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">セキュリティ判断を誤った割合（規則なし → 規則あり）</text>
+
+  <!-- gridlines -->
+  <path d="M 64 80 H 616" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M 64 180 H 616" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M 64 280 H 616" fill="none" stroke="var(--fig-ink, #2d3142)" stroke-width="1"/>
+  <text x="56" y="84" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">100%</text>
+  <text x="56" y="184" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">50%</text>
+  <text x="56" y="284" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">0%</text>
+
+  <!-- group 1: overall -->
+  <rect x="112" y="186" width="48" height="94" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <rect x="168" y="246" width="48" height="34" fill="var(--fig-accent, #bf4520)"/>
+  <text x="136" y="180" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-ink, #2d3142)">47%</text>
+  <text x="192" y="240" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-accent, #bf4520)">17%</text>
+  <text x="164" y="300" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">全体</text>
+
+  <!-- group 2: OSS held-out -->
+  <rect x="296" y="164" width="48" height="116" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <rect x="352" y="216" width="48" height="64" fill="var(--fig-muted, #6b6f80)"/>
+  <text x="320" y="158" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-ink, #2d3142)">58%</text>
+  <text x="376" y="210" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-ink, #2d3142)">32%</text>
+  <text x="348" y="300" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">OSS アプリ</text>
+  <text x="348" y="316" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">規則は未調整</text>
+
+  <!-- group 3: production-style in-sample -->
+  <rect x="480" y="210" width="48" height="70" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <rect x="536" y="276" width="48" height="4" fill="var(--fig-muted, #6b6f80)"/>
+  <text x="504" y="204" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-ink, #2d3142)">35%</text>
+  <text x="560" y="268" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-ink, #2d3142)">2%</text>
+  <text x="532" y="300" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">本番スタイル</text>
+  <text x="532" y="316" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">規則を調整済み</text>
+
+  <!-- legend -->
+  <rect x="112" y="336" width="12" height="12" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <text x="132" y="346" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">規則なし</text>
+  <rect x="224" y="336" width="12" height="12" fill="var(--fig-muted, #6b6f80)"/>
+  <text x="244" y="346" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">規則あり（エージェント用セキュリティ規則）</text>
+</svg>
