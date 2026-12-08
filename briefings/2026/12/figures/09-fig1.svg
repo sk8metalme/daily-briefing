@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="f09-1-title f09-1-desc">
+  <title id="f09-1-title">運用エージェントの変更コマンドが通る防御層</title>
+  <desc id="f09-1-desc">AgentOps 実験のガード付き構成。変更コマンドはキルスイッチ、スコープ、承認、影響範囲、予算、サーバー側ドライラン、RBAC の順に通過する。ゲートは「許可されるか」しか見ないため、最後にハーネス側の結果検証が「インシデントが終わったか」を判定する。RBAC と結果検証を強調している。</desc>
+  <rect x="0" y="0" width="720" height="440" fill="var(--fig-paper, #ffffff)"/>
+
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">変更コマンドが通る順序（上から下へ）</text>
+
+  <!-- arrow down along left -->
+  <path d="M 40 60 V 356" fill="none" stroke="var(--fig-muted, #6b6f80)" stroke-width="1" marker-end="url(#f09-1-arrow)"/>
+
+  <!-- layers: gate (harness) -->
+  <rect x="64" y="52" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="72" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">1. キルスイッチ（ホスト上のファイル）</text>
+
+  <rect x="64" y="92" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="112" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">2. スコープ（namespace shop のみ）</text>
+
+  <rect x="64" y="132" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="152" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">3. 承認（不可逆操作は実行せず返す）</text>
+
+  <rect x="64" y="172" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="192" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">4. 影響範囲（レプリカ上限・Pod は1つずつ）</text>
+
+  <rect x="64" y="212" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="232" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">5. 予算（1インシデント8変更まで）</text>
+
+  <rect x="64" y="252" width="420" height="32" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="80" y="272" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">6. サーバー側ドライラン</text>
+
+  <rect x="64" y="292" width="420" height="40" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="80" y="317" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">7. RBAC（最小権限のサービスアカウント）</text>
+
+  <!-- bracket for gate -->
+  <path d="M 500 52 H 512 V 284 H 500" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="524" y="164" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">手書きゲート</text>
+  <text x="524" y="184" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">bypass 4件が見つかり</text>
+  <text x="524" y="200" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">「弱い境界」と結論</text>
+
+  <text x="524" y="308" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">推奨される本命の境界</text>
+  <text x="524" y="324" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">+ admission policy</text>
+
+  <!-- outcome check -->
+  <rect x="64" y="364" width="420" height="44" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="2"/>
+  <text x="80" y="384" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">結果検証（ハーネス側のチェック）</text>
+  <text x="80" y="400" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">エージェントの報告は信用しない</text>
+  <text x="524" y="384" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">「終わったか」を判定</text>
+  <text x="524" y="400" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">ゲートは「許可か」だけ</text>
+
+  <defs>
+    <marker id="f09-1-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-muted, #6b6f80)"/>
+    </marker>
+  </defs>
+</svg>

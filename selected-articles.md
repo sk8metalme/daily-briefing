@@ -524,3 +524,8 @@
 | 2026-12-08 | Writing the Code Got Cheap. Landing It Did Not. What a Fleet of Coding Agents Actually Costs to Run | https://stepto.net/blog/parallel-coding-agent-fleets-merge-bottleneck-2026 |
 | 2026-12-08 | AI Coding Agents Write 2.7x More Vulnerable Code by Default | https://www.arnica.io/blog/ai-coding-agents-security-benchmark |
 | 2026-12-08 | Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success | https://arxiv.org/abs/2610.24649 |
+| 2026-12-09 | AgentOps, Measured: Three Models Ran Our On-Call Runbook on Real Kubernetes | https://dev.to/devopsdaily/agentops-measured-three-models-ran-our-on-call-runbook-on-real-kubernetes-1440 |
+| 2026-12-09 | What is spec-driven development? | https://vercel.com/i/spec-driven-development |
+| 2026-12-09 | How to run Dependabot and Renovate without a PR backlog | https://lib.findy.co.jp/development/dependency-updates |
+| 2026-12-09 | When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows | https://arxiv.org/abs/2611.39088 |
+| 2026-12-09 | AI Agents Write 44% More Code. Shipped Work Rises 14%. | https://www.devopsness.com/blog/ai-coding-agents-more-code-not-more-software |
