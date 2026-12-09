@@ -529,3 +529,8 @@
 | 2026-12-09 | How to run Dependabot and Renovate without a PR backlog | https://lib.findy.co.jp/development/dependency-updates |
 | 2026-12-09 | When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows | https://arxiv.org/abs/2611.39088 |
 | 2026-12-09 | AI Agents Write 44% More Code. Shipped Work Rises 14%. | https://www.devopsness.com/blog/ai-coding-agents-more-code-not-more-software |
+| 2026-12-10 | Decision Models vs LLMs: Lessons from Testing Jev | https://www.organokov.com/blog/decision-models-jev |
+| 2026-12-10 | Agentic SRE: New capabilities, guardrails, and best practices for 2026 | https://www.n-ix.com/agentic-sre/ |
+| 2026-12-10 | Agent skills in security engineering: encoding the vulnerability triage loop | https://nebulablogs.com/agent-skills-in-security-engineering-encoding-the-vulnerability-triage-loop |
+| 2026-12-10 | AGENTS.md: The File That Gives Your Agent a Memory | https://felipefontoura.com/articles/agents-md/ |
+| 2026-12-10 | AI-Assisted Development at Block | https://engineering.block.xyz/blog/ai-assisted-development-at-block |
