@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="f11-1-title f11-1-desc">
+  <title id="f11-1-title">判断密度とリスクによる自動化の四象限</title>
+  <desc id="f11-1-desc">横軸は判断密度、縦軸はリスク。低リスクかつ低判断は全自動、高リスクは判断密度にかかわらず人が必須、低リスク高判断は人がレビュー。Airbyte の中リスク帯は境界上に置かれ、エンジニアが再分類・承認・引き取りのいずれかを選ぶ。全自動の象限と中リスク帯を強調している。</desc>
+  <rect x="0" y="0" width="720" height="440" fill="var(--fig-paper, #ffffff)"/>
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">人の注意は「判断が結果を変える」場所にだけ置く</text>
+
+  <!-- axes -->
+  <path d="M 96 384 H 680" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" marker-end="url(#f11-1-arrow)"/>
+  <path d="M 96 384 V 60" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1" marker-end="url(#f11-1-arrow)"/>
+  <text x="680" y="408" text-anchor="end" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">判断密度 →</text>
+  <text x="84" y="72" text-anchor="end" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">リスク</text>
+  <text x="84" y="88" text-anchor="end" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">↑</text>
+
+  <!-- quadrants -->
+  <rect x="112" y="72" width="268" height="140" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="128" y="100" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">高リスク・低判断</text>
+  <text x="128" y="124" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">人が必須（Twingate）</text>
+  <text x="128" y="144" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">自動ゲートで落ちたら人へ（Airbyte）</text>
+
+  <rect x="396" y="72" width="268" height="140" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="412" y="100" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">高リスク・高判断</text>
+  <text x="412" y="124" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">本番変更。名前付きオーナーが一次レビュー</text>
+  <text x="412" y="144" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">＋知識継承のための二次レビュー</text>
+
+  <rect x="112" y="228" width="268" height="140" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="128" y="256" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">低リスク・低判断</text>
+  <text x="128" y="280" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">全自動。人のレビューなしでデプロイ</text>
+  <text x="128" y="300" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">例: 依存関係の更新</text>
+
+  <rect x="396" y="228" width="268" height="140" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="412" y="256" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">低リスク・高判断</text>
+  <text x="412" y="280" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">意図を仕様でレビュー（Flare）</text>
+  <text x="412" y="300" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">差分ではなく仕様とデモを見る</text>
+
+  <!-- medium band (accent 2) -->
+  <rect x="236" y="196" width="272" height="48" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="372" y="216" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">中リスク: 5ゲート中3つ通過</text>
+  <text x="372" y="234" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11" fill="var(--fig-muted, #6b6f80)">エンジニアが 再分類 / 承認 / 引き取り を選ぶ</text>
+
+  <defs>
+    <marker id="f11-1-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-rule, #c4c3bf)"/>
+    </marker>
+  </defs>
+</svg>

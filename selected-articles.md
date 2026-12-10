@@ -534,3 +534,8 @@
 | 2026-12-10 | Agent skills in security engineering: encoding the vulnerability triage loop | https://nebulablogs.com/agent-skills-in-security-engineering-encoding-the-vulnerability-triage-loop |
 | 2026-12-10 | AGENTS.md: The File That Gives Your Agent a Memory | https://felipefontoura.com/articles/agents-md/ |
 | 2026-12-10 | AI-Assisted Development at Block | https://engineering.block.xyz/blog/ai-assisted-development-at-block |
+| 2026-12-11 | The Hard Part of AISRE Isn't the AI | https://www.usenix.org/system/files/srecon26emea_slides_guenther.pdf |
+| 2026-12-11 | We Built a CVE Remediation Agent with Plural Workbenches | https://www.plural.sh/blog/we-built-a-cve-remediation-agent-with-plural-workbenches/ |
+| 2026-12-11 | Spec-Driven Development as Prescribed and as Practiced | https://arxiv.org/abs/2608.25202 |
+| 2026-12-11 | Nobody wants to review 1,000 lines of AI-generated code | https://rootly.com/blog/how-engineering-leaders-rethink-code-review-in-the-ai-era |
+| 2026-12-11 | Jev and the rise of decision models: what you need to know and why they matter | https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why |
