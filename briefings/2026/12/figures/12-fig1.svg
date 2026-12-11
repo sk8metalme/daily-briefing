@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="f12-1-title f12-1-desc">
+  <title id="f12-1-title">Jev をセキュリティ制御に置く位置のファネル</title>
+  <desc id="f12-1-desc">全トラフィックをまず高速なルールと小型分類器で絞り、フラグが立ったイベントだけを Jev（約500ms）に送る。Jev はユースケースごとの閾値で判定し、特権フィールドの変更は明示的な認可ルールで扱う。最後にスコア順で人のレビューキューへ回す。Jev の段を強調している。</desc>
+  <rect x="0" y="0" width="720" height="400" fill="var(--fig-paper, #ffffff)"/>
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">Jev は「最初の関門」ではなく「二度目の目」に置く</text>
+
+  <!-- stage 1 -->
+  <rect x="60" y="60" width="600" height="64" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="88" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">全トラフィック: 高速ルール・小型分類器・base64/hex デコード</text>
+  <text x="360" y="108" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">ms 未満〜数 ms。ここで大半を通す／落とす</text>
+
+  <!-- stage 2 (accent) -->
+  <rect x="120" y="140" width="480" height="72" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="360" y="168" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">フラグ付きイベントだけ Jev へ（中央値 約500ms）</text>
+  <text x="360" y="190" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">閾値はユースケース別: WAF 0.59 / 注入 0.88 / ツール 0.22 / 意図 0.61</text>
+
+  <!-- stage 3 -->
+  <rect x="180" y="228" width="360" height="64" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="256" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">特権フィールド変更は明示的な認可ルール</text>
+  <text x="360" y="276" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">paid / emailVerified などはモデルに任せない</text>
+
+  <!-- stage 4 -->
+  <rect x="240" y="308" width="240" height="64" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="336" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">スコア順に人のレビューキュー</text>
+  <text x="360" y="356" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">ラベルではなくスコアで優先度付け</text>
+</svg>

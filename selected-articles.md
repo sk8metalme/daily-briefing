@@ -539,3 +539,8 @@
 | 2026-12-11 | Spec-Driven Development as Prescribed and as Practiced | https://arxiv.org/abs/2608.25202 |
 | 2026-12-11 | Nobody wants to review 1,000 lines of AI-generated code | https://rootly.com/blog/how-engineering-leaders-rethink-code-review-in-the-ai-era |
 | 2026-12-11 | Jev and the rise of decision models: what you need to know and why they matter | https://www.thoughtworks.com/insights/blog/generative-ai/jev-decision-models-what-need-know-why |
+| 2026-12-12 | We Gave an Agent Production Code Access and Then Tried to Sleep at Night | https://ai.engineer/talks/LqLoYksJ6do-we-gave-agent-production-code-access-then |
+| 2026-12-12 | Evaluating JEV as a Security Control | https://www.harness.io/blog/evaluating-jev-as-a-security-control |
+| 2026-12-12 | Scaling AI Agents: What We Learned From 9 Real-World Cases | https://blog.jetbrains.com/blog/2026/11/13/scaling-ai-agents-what-we-learned-from-9-real-world-cases/ |
+| 2026-12-12 | How spec-driven development cut a six-month build to weeks | https://linearb.io/blog/linearb-illouz-affias-spec-driven-development-software-factory |
+| 2026-12-12 | Designing Loops for Production-Grade Work | https://www.liquid.ai/blog/agent-loops |
