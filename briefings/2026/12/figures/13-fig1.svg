@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="f13-1-title f13-1-desc">
+  <title id="f13-1-title">エージェントに任せるタスクの四象限</title>
+  <desc id="f13-1-desc">横軸は「テストが誤りを捕まえられるか」、縦軸は「誤ったときの損害の大きさ」。右下（テストで捕まり損害が小さい）はボイラープレート・テスト生成・ドキュメント・カバレッジのあるリファクタで、委譲向き。左上（テストで捕まりにくく損害が大きい）は認証・暗号・スキーマ移行・規制対象コード・本番ホットフィックスで、人が主導する。依存関係アップグレードは中間に置かれる。右下と左上を強調している。</desc>
+  <rect x="0" y="0" width="720" height="460" fill="var(--fig-paper, #ffffff)"/>
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">委譲の判断軸は2つ: テストで捕まるか × 間違えたら痛いか</text>
+
+  <!-- quadrants -->
+  <rect x="100" y="60" width="280" height="170" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <rect x="380" y="60" width="280" height="170" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="100" y="230" width="280" height="170" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="380" y="230" width="280" height="170" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+
+  <!-- top-left -->
+  <text x="240" y="88" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-accent, #bf4520)">人が主導（必須レビュー）</text>
+  <text x="240" y="118" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">認証・アクセス制御・暗号・シークレット</text>
+  <text x="240" y="140" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">スキーマ変更・データ移行</text>
+  <text x="240" y="162" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">規制対象コード・アーキテクチャ</text>
+  <text x="240" y="184" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">本番ホットフィックス</text>
+
+  <!-- top-right -->
+  <text x="520" y="88" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">委譲可・重いレビュー</text>
+  <text x="520" y="118" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">性能クリティカルな経路</text>
+
+  <!-- bottom-left -->
+  <text x="240" y="258" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-ink, #2d3142)">委譲可・中程度のレビュー</text>
+  <text x="240" y="288" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">バグ再現・トリアージ</text>
+
+  <!-- bottom-right -->
+  <text x="520" y="258" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14" fill="var(--fig-accent, #bf4520)">委譲向き（軽いレビュー）</text>
+  <text x="520" y="288" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">ボイラープレート・CRUD</text>
+  <text x="520" y="310" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">単体テスト生成・ドキュメント</text>
+  <text x="520" y="332" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">カバレッジのある複数ファイルリファクタ</text>
+
+  <!-- middle item -->
+  <rect x="300" y="210" width="160" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="380" y="235" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">依存関係アップグレード</text>
+
+  <!-- axes labels -->
+  <text x="380" y="428" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)">テストが誤りを捕まえられる度合い → 高</text>
+  <text x="70" y="230" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-muted, #6b6f80)" transform="rotate(-90 70 230)">誤ったときの損害 → 大</text>
+</svg>

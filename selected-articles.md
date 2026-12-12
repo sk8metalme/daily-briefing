@@ -544,3 +544,8 @@
 | 2026-12-12 | Scaling AI Agents: What We Learned From 9 Real-World Cases | https://blog.jetbrains.com/blog/2026/11/13/scaling-ai-agents-what-we-learned-from-9-real-world-cases/ |
 | 2026-12-12 | How spec-driven development cut a six-month build to weeks | https://linearb.io/blog/linearb-illouz-affias-spec-driven-development-software-factory |
 | 2026-12-12 | Designing Loops for Production-Grade Work | https://www.liquid.ai/blog/agent-loops |
+| 2026-12-13 | When Should Dependency Updates Invoke Repair Agents? A Lightweight Routing Study | https://arxiv.org/abs/2609.25911 |
+| 2026-12-13 | AIOps in 2026: 47% on ITBench, 10% on Hard On-Call, $6.50 an Investigation, and Four Outages Where the Automation Was the Incident | https://www.ajayk.sh/blog/aiops-2026-incident-response-agents-mttr/ |
+| 2026-12-13 | Jev in Production: The Ops Guide the Launch Threads Skipped | https://www.shipwithjev.com/blog/jev-in-production |
+| 2026-12-13 | AGENTS.md & CLAUDE.md: How to Write Instructions Coding Agents Actually Follow | https://cogny.com/blog/agents-md-claude-md-best-practices |
+| 2026-12-13 | Agentic AI in Engineering: Transforming Code Delivery, Reviews, and Security | https://www.softude.com/blog/ai-powered-code-delivery-and-security |
