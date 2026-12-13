@@ -549,3 +549,8 @@
 | 2026-12-13 | Jev in Production: The Ops Guide the Launch Threads Skipped | https://www.shipwithjev.com/blog/jev-in-production |
 | 2026-12-13 | AGENTS.md & CLAUDE.md: How to Write Instructions Coding Agents Actually Follow | https://cogny.com/blog/agents-md-claude-md-best-practices |
 | 2026-12-13 | Agentic AI in Engineering: Transforming Code Delivery, Reviews, and Security | https://www.softude.com/blog/ai-powered-code-delivery-and-security |
+| 2026-12-14 | Redesign how your team ships software with AI agents | https://about.gitlab.com/blog/redesign-how-your-team-ships-software-with-ai-agents/ |
+| 2026-12-14 | Visdom: Your CI is an Oracle... that lies too | https://virtuslab.com/blog/ai/your-ci-lies-too |
+| 2026-12-14 | AI Agents in Vulnerability Management Guide: Safe Autonomy from Triage to Verified Fix | https://nhimg.org/ai-agents-in-security-engineering-guide |
+| 2026-12-14 | AI-driven CVE overload: where the secure SDLC breaks, and how to fix it | https://virtuslab.com/blog/ai/ai-driven-cve-overload-where-the-secure-sdlc-breaks-and-how-to-fix-it |
+| 2026-12-14 | The hardest part about going AI-native isn't just technical | https://augmentcode.com/blog/hardest-part-about-going-ai-native |

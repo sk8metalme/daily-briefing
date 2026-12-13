@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="f14-1-title f14-1-desc">
+  <title id="f14-1-title">281日のリードタイムに占めるコーディングの割合</title>
+  <desc id="f14-1-desc">リードタイム281日のうちコーディングは約32日。コーディングを50%速くしても約16日（約6%）しか縮まず、コーディングをゼロにしても約88%（約249日）の待ち・承認・調整は残る。残る部分を強調している。</desc>
+  <rect x="0" y="0" width="720" height="340" fill="var(--fig-paper, #ffffff)"/>
+  <text x="24" y="32" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="16" fill="var(--fig-ink, #2d3142)">コーディングを速くしても、リードタイムの大半は動かない</text>
+
+  <!-- row 1: current -->
+  <text x="24" y="92" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">現状</text>
+  <rect x="96" y="72" width="68" height="32" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="164" y="72" width="532" height="32" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="130" y="93" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-ink, #2d3142)">32日</text>
+  <text x="430" y="93" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">待ち・明確化・環境・承認・他チーム調整（約249日）</text>
+  <text x="696" y="124" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">計 281日</text>
+
+  <!-- row 2: coding 50% faster -->
+  <text x="24" y="172" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">50%高速化</text>
+  <rect x="96" y="152" width="36" height="32" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="132" y="152" width="532" height="32" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="114" y="173" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-ink, #2d3142)">16</text>
+  <text x="664" y="204" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">計 約265日（約6%短縮）</text>
+
+  <!-- row 3: coding zero -->
+  <text x="24" y="252" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)">ゼロ</text>
+  <rect x="96" y="232" width="532" height="32" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="362" y="253" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="12" fill="var(--fig-ink, #2d3142)">コーディング以外の約88%はそのまま残る</text>
+  <text x="628" y="284" text-anchor="end" font-family="'Geist Mono', monospace" font-size="11" fill="var(--fig-muted, #6b6f80)">計 約249日</text>
+
+  <!-- legend -->
+  <rect x="96" y="304" width="16" height="12" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="120" y="314" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11" fill="var(--fig-muted, #6b6f80)">コーディング</text>
+  <rect x="224" y="304" width="16" height="12" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="248" y="314" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11" fill="var(--fig-muted, #6b6f80)">コーディング以外（待ち・承認・調整）</text>
+  <text x="696" y="314" text-anchor="end" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11" fill="var(--fig-muted, #6b6f80)">出典: GitLab（IT Revolution 論文の試算）</text>
+</svg>
