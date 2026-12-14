@@ -554,3 +554,8 @@
 | 2026-12-14 | AI Agents in Vulnerability Management Guide: Safe Autonomy from Triage to Verified Fix | https://nhimg.org/ai-agents-in-security-engineering-guide |
 | 2026-12-14 | AI-driven CVE overload: where the secure SDLC breaks, and how to fix it | https://virtuslab.com/blog/ai/ai-driven-cve-overload-where-the-secure-sdlc-breaks-and-how-to-fix-it |
 | 2026-12-14 | The hardest part about going AI-native isn't just technical | https://augmentcode.com/blog/hardest-part-about-going-ai-native |
+| 2026-12-15 | Should an AI Coding Agent Upgrade Your Dependencies on Its Own? | https://safeguard.sh/resources/blog/should-ai-coding-agents-upgrade-dependencies-on-their-own |
+| 2026-12-15 | Designing Production AI Systems with Jev | https://www.archcrux.com/articles/designing-production-ai-systems-with-jev |
+| 2026-12-15 | How an AI-Native Engineering Team Does Code Review | https://agentfield.ai/blog/ai-native-code-review |
+| 2026-12-15 | AI Agents for SRE: From Alert Triage to Supervised Remediation | https://luminabyte.de/en/blog/ai-agents-sre-incident-response |
+| 2026-12-15 | AI Agents Are Turning Developers Into Engineering Orchestrators and Moving the Risk to Review | https://blog.codacy.com/ai-agents-are-turning-developers-into-engineering-orchestrators-and-moving-the-risk-to-review |
