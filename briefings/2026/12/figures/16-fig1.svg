@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img"
+     aria-labelledby="ttms-title ttms-desc">
+  <title id="ttms-title">AI エージェント導入パイロットの工程別リードタイム</title>
+  <desc id="ttms-desc">導入前は準備10h・レビュー待ち3h・レビュー3h・承認後デプロイ4hの計20h。導入中は準備4h・待ち5h・レビュー5h・デプロイ4hの計18h。準備の短縮6時間のうち4時間がレビュー側で相殺された（記事の例示値）。</desc>
+
+  <rect x="0" y="0" width="720" height="300" fill="var(--fig-paper, #ffffff)"/>
+
+  <text x="120" y="32" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">着手から本番まで（30件ずつの平均・記事の例示値）</text>
+
+  <!-- 導入前 -->
+  <text x="108" y="84" text-anchor="end" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">導入前</text>
+  <text x="108" y="100" text-anchor="end" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">20h</text>
+  <rect x="120" y="64" width="280" height="44" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="260" y="91" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">準備 10h</text>
+  <rect x="400" y="64" width="84" height="44" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="442" y="91" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">待ち 3h</text>
+  <rect x="484" y="64" width="84" height="44" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="526" y="91" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">審査 3h</text>
+  <rect x="568" y="64" width="112" height="44" fill="var(--fig-rule, #c4c3bf)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="624" y="91" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">デプロイ 4h</text>
+
+  <!-- 導入中 -->
+  <text x="108" y="164" text-anchor="end" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">導入中</text>
+  <text x="108" y="180" text-anchor="end" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">18h</text>
+  <rect x="120" y="144" width="112" height="44" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="176" y="171" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">準備 4h</text>
+  <rect x="232" y="144" width="140" height="44" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="302" y="171" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">待ち 5h</text>
+  <rect x="372" y="144" width="140" height="44" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="442" y="171" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">審査 5h</text>
+  <rect x="512" y="144" width="112" height="44" fill="var(--fig-rule, #c4c3bf)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="568" y="171" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">デプロイ 4h</text>
+
+  <text x="120" y="216" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">準備は 6h 短縮、待ち＋審査が 4h 増加 → 正味 −2h（−10%）。差し戻しは 4/30 → 8/30 件</text>
+
+  <!-- 凡例 -->
+  <rect x="120" y="256" width="16" height="12" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="144" y="266" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">着手→レビュー提出</text>
+  <rect x="272" y="256" width="16" height="12" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="296" y="266" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">初回レビュー待ち</text>
+  <rect x="416" y="256" width="16" height="12" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="440" y="266" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">レビュー→承認</text>
+  <rect x="548" y="256" width="16" height="12" fill="var(--fig-rule, #c4c3bf)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="572" y="266" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">承認→デプロイ</text>
+</svg>

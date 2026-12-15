@@ -559,3 +559,8 @@
 | 2026-12-15 | How an AI-Native Engineering Team Does Code Review | https://agentfield.ai/blog/ai-native-code-review |
 | 2026-12-15 | AI Agents for SRE: From Alert Triage to Supervised Remediation | https://luminabyte.de/en/blog/ai-agents-sre-incident-response |
 | 2026-12-15 | AI Agents Are Turning Developers Into Engineering Orchestrators and Moving the Risk to Review | https://blog.codacy.com/ai-agents-are-turning-developers-into-engineering-orchestrators-and-moving-the-risk-to-review |
+| 2026-12-16 | When Do AI Agents Help Teams Deploy Software Changes Faster? | https://ttms.com/my/when-do-ai-agents-help-teams-deploy-software-changes-faster/ |
+| 2026-12-16 | AI-DLC in a Team: the Agent Is No Longer the Bottleneck | https://agiusalexandre.com/blog/2026-09-26-ai-dlc-collaborative-team-bottleneck/ |
+| 2026-12-16 | Jev \| Agentic Engineering Playbook | https://stevekinney.com/courses/ai-development-setup/jev |
+| 2026-12-16 | Wake Claude on Dependabot Alerts with AgentRQ Hooks | https://agentrq.com/blog/dependabot-alerts-wake-claude-code-agent-with-agentrq-hooks |
+| 2026-12-16 | How a 400-Engineer SaaS Company Cut PR-to-Production from 4.2 Days to 6.4 Hours with Claude Code Multi-Agent DevOps | https://dev.to/dextralabs/how-a-400-engineer-saas-company-cut-pr-to-production-from-42-days-to-64-hours-with-claude-code-10fb |
