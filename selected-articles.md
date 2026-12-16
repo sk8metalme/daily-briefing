@@ -564,3 +564,8 @@
 | 2026-12-16 | Jev \| Agentic Engineering Playbook | https://stevekinney.com/courses/ai-development-setup/jev |
 | 2026-12-16 | Wake Claude on Dependabot Alerts with AgentRQ Hooks | https://agentrq.com/blog/dependabot-alerts-wake-claude-code-agent-with-agentrq-hooks |
 | 2026-12-16 | How a 400-Engineer SaaS Company Cut PR-to-Production from 4.2 Days to 6.4 Hours with Claude Code Multi-Agent DevOps | https://dev.to/dextralabs/how-a-400-engineer-saas-company-cut-pr-to-production-from-42-days-to-64-hours-with-claude-code-10fb |
+| 2026-12-17 | The SRE Agent Playbook | https://pagerduty.com/eng/the-sre-agent-playbook |
+| 2026-12-17 | How to turn legacy remediation playbooks into AI agents and share them with everyone | https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange |
+| 2026-12-17 | Agent-Orchestrated Security Vulnerability Remediation | https://www.zenml.io/llmops-database/agent-orchestrated-security-vulnerability-remediation |
+| 2026-12-17 | Spec-driven development with Claude Code: a workflow | https://fenbs.ai/blog/spec-driven-development-claude-code |
+| 2026-12-17 | Engineering Teams Are Reorganizing for AI in Completely Opposite Directions | https://larridin.com/blog/engineering-org-design-for-ai |
