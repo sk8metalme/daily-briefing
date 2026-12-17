@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img"
+     aria-labelledby="ladder-title ladder-desc">
+  <title id="ladder-title">Intuit のエージェント習熟度ラダー</title>
+  <desc id="ladder-desc">Tasking、Directing、Orchestrating、Autonomous with Oversight の4段階。段が上がるほど人間の位置が in the loop から on the loop、over the loop へ移る。全ピープルリーダーの到達目標は Orchestrating。</desc>
+
+  <rect x="0" y="0" width="720" height="360" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 基準線 -->
+  <path d="M 40 292 H 680" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <!-- 段1 Tasking -->
+  <rect x="40" y="228" width="148" height="64" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="56" y="252" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">1. Tasking</text>
+  <text x="56" y="272" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">単発タスクを任せる</text>
+
+  <!-- 段2 Directing -->
+  <rect x="200" y="180" width="148" height="112" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="216" y="204" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">2. Directing</text>
+  <text x="216" y="224" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">文脈を渡し反復する</text>
+  <text x="216" y="276" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">in the loop</text>
+
+  <!-- 段3 Orchestrating（アクセント） -->
+  <rect x="360" y="124" width="148" height="168" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="376" y="148" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">3. Orchestrating</text>
+  <text x="376" y="168" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">常設ワークフローを回し</text>
+  <text x="376" y="184" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">全判断を自分が持つ</text>
+  <text x="376" y="276" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">on the loop</text>
+
+  <!-- 段4 Autonomous with Oversight -->
+  <rect x="520" y="68" width="160" height="224" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="536" y="92" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">4. Autonomous</text>
+  <text x="536" y="108" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">with Oversight</text>
+  <text x="536" y="128" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">ミッション・閾値を設定</text>
+  <text x="536" y="144" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">重要判断は自ら承認</text>
+  <text x="536" y="276" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">over the loop</text>
+
+  <!-- コールアウト -->
+  <path d="M 434 124 V 64 H 400" fill="none" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="40" y="60" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-ink, #2d3142)">全ピープルリーダーの到達目標</text>
+  <text x="40" y="76" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">エンジニアとリーダーで同一のラダーを使う</text>
+
+  <!-- 凡例 -->
+  <rect x="40" y="320" width="12" height="12" rx="2"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="60" y="330" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">必須到達段階</text>
+  <rect x="168" y="320" width="12" height="12" rx="2"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="188" y="330" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">その他の段階（高さ＝委譲の広さ）</text>
+</svg>

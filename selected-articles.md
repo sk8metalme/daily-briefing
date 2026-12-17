@@ -569,3 +569,8 @@
 | 2026-12-17 | Agent-Orchestrated Security Vulnerability Remediation | https://www.zenml.io/llmops-database/agent-orchestrated-security-vulnerability-remediation |
 | 2026-12-17 | Spec-driven development with Claude Code: a workflow | https://fenbs.ai/blog/spec-driven-development-claude-code |
 | 2026-12-17 | Engineering Teams Are Reorganizing for AI in Completely Opposite Directions | https://larridin.com/blog/engineering-org-design-for-ai |
+| 2026-12-18 | Leading an AI-native engineering org: what changes for leaders when agents join the team | https://www.intuit.com/blog/innovative-thinking/tech-innovation/leading-ai-native-engineering-organization/ |
+| 2026-12-18 | Ten Months with Copilot Coding Agent in dotnet/runtime | https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/ |
+| 2026-12-18 | How to teach SRE AI agents to fail safely and earn your team's trust | https://www.infoworld.com/article/4195114/how-to-teach-sre-ai-agents-to-fail-safely-and-earn-your-teams-trust.html |
+| 2026-12-18 | From Alert to Fix: A Proof-Driven AppSec Vulnerability Remediation Process | https://www.plexicus.ai/blog/code-remediation/from-alert-to-fix-proof-driven-appsec/ |
+| 2026-12-18 | jevals: Agent evals and guardrails as Jev decisions | https://github.com/openlayer-ai/jevals |
