@@ -574,3 +574,8 @@
 | 2026-12-18 | How to teach SRE AI agents to fail safely and earn your team's trust | https://www.infoworld.com/article/4195114/how-to-teach-sre-ai-agents-to-fail-safely-and-earn-your-teams-trust.html |
 | 2026-12-18 | From Alert to Fix: A Proof-Driven AppSec Vulnerability Remediation Process | https://www.plexicus.ai/blog/code-remediation/from-alert-to-fix-proof-driven-appsec/ |
 | 2026-12-18 | jevals: Agent evals and guardrails as Jev decisions | https://github.com/openlayer-ai/jevals |
+| 2026-12-19 | Agentic coding is straining CI. Here's how we scaled test impact analysis at Anthropic | https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic |
+| 2026-12-19 | Engineers are shipping faster, so we made our CI self-driving to keep up | https://posthog.com/blog/self-driving-ci |
+| 2026-12-19 | Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories | https://arxiv.org/abs/2611.09808 |
+| 2026-12-19 | Make the codebase and its context agent-ready | https://about.gitlab.com/ai-native-playbook/topics/governing-and-scaling/make-the-codebase-and-its-context-agent-ready/ |
+| 2026-12-19 | Jev Explained: Adding a Decision Layer Between LLMs and AI Agents | https://builder.aws.com/content/3JmcgnkwKYnhTCvMEsTOpcmV84k/jev-explained-adding-a-decision-layer-between-llms-and-ai-agents |

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="ghsa-funnel-title ghsa-funnel-desc" font-family="Geist, 'Noto Sans JP', sans-serif">
+  <title id="ghsa-funnel-title">GHSA 修正コミットからエージェント関与候補を絞り込むファネル</title>
+  <desc id="ghsa-funnel-desc">レビュー済みアドバイザリ35,774件から、リポジトリ紐づけ31,226件、履歴マイニング30,908件、エージェント証拠とのリンク498件、人名衝突除外後469件へ絞り込み、469件は直接帰属448件と痕跡のみ21件に分かれる。</desc>
+  <rect x="0" y="0" width="720" height="400" fill="var(--fig-paper, #ffffff)"/>
+  <!-- stage 1 -->
+  <rect x="40" y="24" width="440" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="56" y="52" font-size="14" fill="var(--fig-ink, #2d3142)">レビュー済み GHSA</text>
+  <text x="464" y="52" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">35,774</text>
+  <!-- stage 2 -->
+  <rect x="60" y="80" width="400" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="76" y="108" font-size="14" fill="var(--fig-ink, #2d3142)">GitHub リポジトリに紐づけ</text>
+  <text x="444" y="108" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">31,226</text>
+  <!-- stage 3 -->
+  <rect x="80" y="136" width="360" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="96" y="164" font-size="14" fill="var(--fig-ink, #2d3142)">履歴をマイニング</text>
+  <text x="424" y="164" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">30,908</text>
+  <!-- stage 4 -->
+  <rect x="160" y="192" width="200" height="44" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="176" y="220" font-size="13" fill="var(--fig-ink, #2d3142)">4ルールで一致</text>
+  <text x="344" y="220" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">498</text>
+  <!-- stage 5 (accent) -->
+  <rect x="180" y="248" width="160" height="44" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="192" y="276" font-size="13" fill="var(--fig-ink, #2d3142)">人名衝突を除外</text>
+  <text x="328" y="276" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-accent, #bf4520)">469</text>
+  <!-- split -->
+  <line x1="260" y1="292" x2="260" y2="308" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <line x1="168" y1="308" x2="352" y2="308" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <line x1="168" y1="308" x2="168" y2="320" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <line x1="352" y1="308" x2="352" y2="320" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="88" y="320" width="160" height="44" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1.5"/>
+  <text x="100" y="340" font-size="12" fill="var(--fig-ink, #2d3142)">直接帰属</text>
+  <text x="100" y="356" font-size="11" fill="var(--fig-muted, #6b6f80)">トレーラ・ボット ID</text>
+  <text x="236" y="348" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-accent, #bf4520)">448</text>
+  <rect x="272" y="320" width="160" height="44" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="284" y="340" font-size="12" fill="var(--fig-ink, #2d3142)">痕跡のみ</text>
+  <text x="284" y="356" font-size="11" fill="var(--fig-muted, #6b6f80)">指示・設定ファイル</text>
+  <text x="420" y="348" font-size="14" text-anchor="end" font-family="'Geist Mono', monospace" fill="var(--fig-ink, #2d3142)">21</text>
+  <!-- side notes -->
+  <text x="500" y="220" font-size="12" fill="var(--fig-muted, #6b6f80)">候補コミット 240,205 件を</text>
+  <text x="500" y="236" font-size="12" fill="var(--fig-muted, #6b6f80)">精度重視の決定論ルールで絞る</text>
+  <text x="456" y="336" font-size="12" fill="var(--fig-muted, #6b6f80)">High 200 件・Critical 49 件</text>
+  <text x="456" y="352" font-size="12" fill="var(--fig-muted, #6b6f80)">Claude 306 / Copilot 57 / Cursor 42</text>
+  <text x="40" y="388" font-size="11" fill="var(--fig-muted, #6b6f80)">単位: アドバイザリ件数（候補コミット数を除く）。出典: arXiv:2611.09808</text>
+</svg>
