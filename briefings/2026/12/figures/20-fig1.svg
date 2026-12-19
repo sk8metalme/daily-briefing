@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img"
+     aria-labelledby="bnm-title bnm-desc">
+  <title id="bnm-title">ボトルネックの移動: 3種類の組織</title>
+  <desc id="bnm-desc">コーディング、レビュー、リリースの3工程のうち、組織の段階ごとに制約がどこにあるかを示す。段階1は手書きコーディング、段階2はレビュー、段階3はリリースが制約になる。</desc>
+
+  <rect x="0" y="0" width="720" height="300" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 列見出し -->
+  <text x="300" y="36" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">コーディング</text>
+  <text x="456" y="36" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">レビュー・マージ</text>
+  <text x="612" y="36" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">CI・E2E・リリース</text>
+
+  <!-- 行見出し -->
+  <text x="24" y="84" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">段階1</text>
+  <text x="24" y="102" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">AI 本格導入なし</text>
+  <text x="24" y="160" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">段階2</text>
+  <text x="24" y="178" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">AI 実装+AI レビュー</text>
+  <text x="24" y="194" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">マージ判断は全件人間</text>
+  <text x="24" y="236" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">段階3</text>
+  <text x="24" y="254" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">低リスクは自動マージ</text>
+
+  <!-- 段階1 -->
+  <rect x="236" y="68" width="128" height="40" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-ink, #2d3142)" stroke-width="2"/>
+  <text x="300" y="93" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">制約: 手書き</text>
+  <rect x="392" y="68" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="548" y="68" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <!-- 段階2 -->
+  <rect x="236" y="148" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="392" y="148" width="128" height="40" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="2"/>
+  <text x="456" y="166" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">制約: レビューの壁</text>
+  <text x="456" y="181" text-anchor="middle" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">pickup 5.25x</text>
+  <rect x="548" y="148" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <!-- 段階3 -->
+  <rect x="236" y="224" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="392" y="224" width="128" height="40" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="548" y="224" width="128" height="40" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="2"/>
+  <text x="612" y="242" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">制約: リリース詰まり</text>
+  <text x="612" y="257" text-anchor="middle" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">release train</text>
+
+  <!-- 移動を示す直交コネクタ -->
+  <path d="M 364 88 H 380 V 168 H 392" fill="none" stroke="var(--fig-muted, #6b6f80)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#bnm-arrow)"/>
+  <path d="M 520 168 H 536 V 244 H 548" fill="none" stroke="var(--fig-muted, #6b6f80)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#bnm-arrow)"/>
+
+  <text x="360" y="288" text-anchor="middle" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">破線 = 前段の制約を解消すると、制約は次の工程へ移る</text>
+
+  <defs>
+    <marker id="bnm-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-muted, #6b6f80)"/>
+    </marker>
+  </defs>
+</svg>

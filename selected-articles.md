@@ -579,3 +579,8 @@
 | 2026-12-19 | Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories | https://arxiv.org/abs/2611.09808 |
 | 2026-12-19 | Make the codebase and its context agent-ready | https://about.gitlab.com/ai-native-playbook/topics/governing-and-scaling/make-the-codebase-and-its-context-agent-ready/ |
 | 2026-12-19 | Jev Explained: Adding a Decision Layer Between LLMs and AI Agents | https://builder.aws.com/content/3JmcgnkwKYnhTCvMEsTOpcmV84k/jev-explained-adding-a-decision-layer-between-llms-and-ai-agents |
+| 2026-12-20 | The bottleneck moved again: what comes after code review | https://linearb.io/blog/the-bottleneck-moved-again |
+| 2026-12-20 | Code Review at Agent Scale: Reviewing AI-Generated PRs | https://repowise.dev/blog/engineering/code-review-at-agent-scale |
+| 2026-12-20 | Stop Routing on the Label: Confidence-Based Ticket Triage with TypeSafe Jev and ByteChef | https://dev.to/bytechef/stop-routing-on-the-label-confidence-based-ticket-triage-with-typesafe-jev-and-bytechef-31d9 |
+| 2026-12-20 | Manage your software dependencies or they will manage you | https://moderne.ai/blog/manage-your-software-dependencies-or-they-will-manage-you |
+| 2026-12-20 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | https://arxiv.org/abs/2611.05094 |
