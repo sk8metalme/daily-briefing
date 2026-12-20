@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img"
+     aria-labelledby="mat21-title mat21-desc">
+  <title id="mat21-title">エージェント AI 成熟度の5段階と回答組織の分布</title>
+  <desc id="mat21-desc">5段階のうち約8割の組織が最初の2段階にとどまり、第2段階から第3段階への移行で環境・ガバナンス・計測の投資が必要になる</desc>
+
+  <rect x="0" y="0" width="720" height="340" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 段階バー -->
+  <rect x="40" y="96" width="124" height="88" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <rect x="172" y="96" width="124" height="88" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <rect x="304" y="96" width="124" height="88" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="436" y="96" width="124" height="88" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="568" y="96" width="124" height="88" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <g font-family="Geist, 'Noto Sans JP', sans-serif" font-size="13" fill="var(--fig-ink, #2d3142)" text-anchor="middle">
+    <text x="102" y="128">1. コード補完</text>
+    <text x="102" y="148" font-size="11" fill="var(--fig-muted, #6b6f80)">個人の IDE</text>
+    <text x="234" y="128">2. ローカル</text>
+    <text x="234" y="148">エージェント</text>
+    <text x="234" y="168" font-size="11" fill="var(--fig-muted, #6b6f80)">人が指示</text>
+    <text x="366" y="128">3. クラウド</text>
+    <text x="366" y="148">イベント駆動</text>
+    <text x="498" y="128">4. 自ら仕事を</text>
+    <text x="498" y="148">引く</text>
+    <text x="630" y="128">5. ライフサイクル</text>
+    <text x="630" y="148">横断の協調</text>
+  </g>
+
+  <!-- 分布ブラケット -->
+  <path d="M 40 84 V 72 H 296 V 84" fill="none" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="168" y="60" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">回答組織の約80%がここ</text>
+  <path d="M 304 84 V 72 H 692 V 84" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="498" y="60" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">少数</text>
+
+  <!-- 境界の注記 -->
+  <path d="M 300 192 V 220" fill="none" stroke="var(--fig-ink, #2d3142)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="300" y="240" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">2→3 の壁: 標準化環境・集中ログ・計測が未整備</text>
+
+  <!-- ギャップ指標 -->
+  <g font-family="'Geist Mono', monospace" font-size="12" fill="var(--fig-muted, #6b6f80)" text-anchor="middle">
+    <text x="120" y="292">78% エージェント稼働</text>
+    <text x="290" y="292">70% 環境が非対応</text>
+    <text x="450" y="292">69% 保護が弱い</text>
+    <text x="610" y="292">66% 指標なし</text>
+  </g>
+  <line x1="40" y1="268" x2="692" y2="268" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="366" y="320" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">出典: Coder 調査（100組織）。段階3〜5の名称は記事の記述を要約したもの</text>
+</svg>

@@ -584,3 +584,8 @@
 | 2026-12-20 | Stop Routing on the Label: Confidence-Based Ticket Triage with TypeSafe Jev and ByteChef | https://dev.to/bytechef/stop-routing-on-the-label-confidence-based-ticket-triage-with-typesafe-jev-and-bytechef-31d9 |
 | 2026-12-20 | Manage your software dependencies or they will manage you | https://moderne.ai/blog/manage-your-software-dependencies-or-they-will-manage-you |
 | 2026-12-20 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | https://arxiv.org/abs/2611.05094 |
+| 2026-12-21 | AI-Powered Dependency Updates: OpenCode vs. GitHub Agentic Workflows | https://www.codecentric.de/en/knowledge-hub/blog/ai-powered-dependency-updates-opencode-vs-github-agentic-workflows |
+| 2026-12-21 | Building a better Dependabot with AI agents | https://cdm.dev/blog/better-dependabot/ |
+| 2026-12-21 | How to Estimate Agent Work From Its Logs | https://www.gregceccarelli.com/writing/how-to-estimate-agent-work-from-its-logs |
+| 2026-12-21 | Agent Guardrail with Jev | https://github.com/xano-community/agent-guardrail-jev |
+| 2026-12-21 | What 100 Engineering Teams Revealed About AI Maturity and What to Do About It | https://coder.com/blog/what-100-engineering-teams-revealed-about-ai-maturity-and-what-to-do-about-it |
