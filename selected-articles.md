@@ -589,3 +589,8 @@
 | 2026-12-21 | How to Estimate Agent Work From Its Logs | https://www.gregceccarelli.com/writing/how-to-estimate-agent-work-from-its-logs |
 | 2026-12-21 | Agent Guardrail with Jev | https://github.com/xano-community/agent-guardrail-jev |
 | 2026-12-21 | What 100 Engineering Teams Revealed About AI Maturity and What to Do About It | https://coder.com/blog/what-100-engineering-teams-revealed-about-ai-maturity-and-what-to-do-about-it |
+| 2026-12-22 | From Security Debt to Zero Criticals: AI Vulnerability Remediation with Orca MCP and Claude Code | https://orca.security/resources/blog/from-security-debt-to-zero-criticals-ai-vulnerability-remediation-with-orca-mcp-and-claude-code/ |
+| 2026-12-22 | How We Learned to Trust an AI Agent to Triage Production Incidents | https://kiro.dev/blog/trust-agent-triage/ |
+| 2026-12-22 | 30 to 70 PRs a Day: How We Managed to Not Wreck Our Systems | https://www.honeycomb.io/blog/30-70-prs-day-how-we-managed-not-wreck-systems |
+| 2026-12-22 | Building Production Agents with Jev and LangGraph | https://www.langchain.com/blog/building-prod-with-jev-and-langgraph |
+| 2026-12-22 | Spec-driven Development Isn't Waterfall - Unless You're Using It That Way | https://www.scrum.org/resources/blog/spec-driven-development-isnt-waterfall-unless-youre-using-it-way |

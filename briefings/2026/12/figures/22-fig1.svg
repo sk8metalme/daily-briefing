@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img"
+     aria-labelledby="kiro22-title kiro22-desc">
+  <title id="kiro22-title">トリアージエージェントの知識レイヤー（コスト順）</title>
+  <desc id="kiro22-desc">常時ロードする必須事実、チケットに一致したときだけ読む107本のプレイブック、最初に検索する過去調査アーカイブの3層。下の層ほど大きいがコンテキストには入れない</desc>
+
+  <rect x="0" y="0" width="720" height="360" fill="var(--fig-paper, #ffffff)"/>
+
+  <text x="40" y="36" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="15"
+        fill="var(--fig-ink, #2d3142)">知識はコスト順に積む（上ほど常時コンテキストに載る）</text>
+
+  <!-- 層1: 常時ロード（アクセント） -->
+  <rect x="200" y="60" width="320" height="64" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="360" y="88" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14"
+        fill="var(--fig-ink, #2d3142)">必須事実 + steering ルール</text>
+  <text x="360" y="108" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">常時ロード / 107本の索引のみ</text>
+
+  <!-- 層2: オンデマンド -->
+  <rect x="140" y="140" width="440" height="72" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="172" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14"
+        fill="var(--fig-ink, #2d3142)">Markdown プレイブック（skills）</text>
+  <text x="360" y="192" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">チケット一致時だけ本文をロード</text>
+
+  <!-- 層3: アーカイブ -->
+  <rect x="80" y="228" width="560" height="80" rx="6"
+        fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="262" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="14"
+        fill="var(--fig-ink, #2d3142)">過去調査アーカイブ + 修正レッスン</text>
+  <text x="360" y="284" text-anchor="middle" font-family="'Geist Mono', monospace" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">検索で取り出す / 新セッションが最初に引く</text>
+
+  <!-- 右側: 書き戻しループ（アクセント2） -->
+  <path d="M 640 268 H 676 V 92 H 528" fill="none" stroke="var(--fig-accent, #bf4520)"
+        stroke-width="1" marker-end="url(#kiro22-arrow)"/>
+  <rect x="644" y="168" width="64" height="24" fill="var(--fig-paper, #ffffff)"/>
+  <text x="676" y="184" text-anchor="middle" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11"
+        fill="var(--fig-accent, #bf4520)">人が査読</text>
+
+  <!-- 左側の軸 -->
+  <path d="M 48 300 V 72" fill="none" stroke="var(--fig-muted, #6b6f80)" stroke-width="1"
+        marker-end="url(#kiro22-arrow-m)"/>
+  <text x="56" y="72" font-family="'Geist Mono', monospace" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">高コスト</text>
+  <text x="56" y="304" font-family="'Geist Mono', monospace" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">低コスト</text>
+
+  <text x="40" y="340" font-family="Geist, 'Noto Sans JP', sans-serif" font-size="11"
+        fill="var(--fig-muted, #6b6f80)">出典: Kiro blog「How We Learned to Trust an AI Agent to Triage Production Incidents」をもとに作図</text>
+
+  <defs>
+    <marker id="kiro22-arrow" viewBox="0 0 8 8" refX="7" refY="4"
+            markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-accent, #bf4520)"/>
+    </marker>
+    <marker id="kiro22-arrow-m" viewBox="0 0 8 8" refX="7" refY="4"
+            markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-muted, #6b6f80)"/>
+    </marker>
+  </defs>
+</svg>
