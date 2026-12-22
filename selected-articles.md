@@ -594,3 +594,8 @@
 | 2026-12-22 | 30 to 70 PRs a Day: How We Managed to Not Wreck Our Systems | https://www.honeycomb.io/blog/30-70-prs-day-how-we-managed-not-wreck-systems |
 | 2026-12-22 | Building Production Agents with Jev and LangGraph | https://www.langchain.com/blog/building-prod-with-jev-and-langgraph |
 | 2026-12-22 | Spec-driven Development Isn't Waterfall - Unless You're Using It That Way | https://www.scrum.org/resources/blog/spec-driven-development-isnt-waterfall-unless-youre-using-it-way |
+| 2026-12-23 | HMCTS and CGI use agentic AI to accelerate vulnerability remediation | https://www.cgi.com/en/case-study/central-and-federal-government/hmcts-and-cgi-use-agentic-ai-to-accelerate-vulnerability-remediation |
+| 2026-12-23 | AI Workflow Notes, December 2026 | https://mikezornek.com/posts/2026/12/ai-workflow-notes/ |
+| 2026-12-23 | The engineering manager's guide to AI coding agent adoption: 4 stages, what to measure, what not to | https://dev.to/entelligence-ai/the-engineering-managers-guide-to-ai-coding-agent-adoption-4-stages-what-to-measure-what-not-to-5gdm |
+| 2026-12-23 | Gate Tool Calls with Jev (Agent SDK) | https://openrouter.ai/docs/cookbook/building-agents/gate-tool-calls-with-jev-agent |
+| 2026-12-23 | Adopting Kiro for Spec-Driven Development on a Multi-Repo Brownfield Application | https://community.ibm.com/community/user/blogs/sayan-nandi/2026/05/15/adopting-kiro-for-spec-driven-development-on-a-mul |

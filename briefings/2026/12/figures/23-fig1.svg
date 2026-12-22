@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="stg23-title stg23-desc" font-family="Geist, 'Noto Sans JP', sans-serif">
+  <title id="stg23-title">AI コーディングエージェント採用の4段階と、段階ごとのマネージャーの打ち手</title>
+  <desc id="stg23-desc">Getting started、Developing、Proficient、Pioneering の4段階を左から右へ階段状に並べ、各段階の観察される行動とマネージャーの打ち手を記す。段階は評価ではなくコーチングの手がかりである。</desc>
+  <rect x="0" y="0" width="720" height="300" fill="var(--fig-paper, #ffffff)"/>
+  <!-- steps -->
+  <rect x="24" y="168" width="160" height="72" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <rect x="196" y="136" width="160" height="104" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)"/>
+  <rect x="368" y="104" width="160" height="136" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <rect x="540" y="72" width="160" height="168" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)"/>
+  <!-- labels -->
+  <text x="36" y="192" font-size="15" fill="var(--fig-ink, #2d3142)">Getting started</text>
+  <text x="36" y="212" font-size="12" fill="var(--fig-muted, #6b6f80)">単一ファイル編集</text>
+  <text x="36" y="228" font-size="12" fill="var(--fig-ink, #2d3142)">→ テストコマンドを記載</text>
+
+  <text x="208" y="160" font-size="15" fill="var(--fig-ink, #2d3142)">Developing</text>
+  <text x="208" y="180" font-size="12" fill="var(--fig-muted, #6b6f80)">計画なしで複数ファイル</text>
+  <text x="208" y="212" font-size="12" fill="var(--fig-ink, #2d3142)">→ plan-first を教える</text>
+  <text x="208" y="228" font-size="12" fill="var(--fig-ink, #2d3142)">→ diff 上限を合意</text>
+
+  <text x="380" y="128" font-size="15" fill="var(--fig-ink, #2d3142)">Proficient</text>
+  <text x="380" y="148" font-size="12" fill="var(--fig-muted, #6b6f80)">計画・テスト検証・再利用</text>
+  <text x="380" y="228" font-size="12" fill="var(--fig-ink, #2d3142)">→ 反復プロンプトをスキル化</text>
+
+  <text x="552" y="96" font-size="15" fill="var(--fig-ink, #2d3142)">Pioneering</text>
+  <text x="552" y="116" font-size="12" fill="var(--fig-muted, #6b6f80)">サブエージェント・MCP</text>
+  <text x="552" y="212" font-size="12" fill="var(--fig-ink, #2d3142)">→ プレイブック執筆時間</text>
+  <text x="552" y="228" font-size="12" fill="var(--fig-ink, #2d3142)">→ 他者に強制しない</text>
+  <!-- axis -->
+  <line x1="24" y1="256" x2="700" y2="256" stroke="var(--fig-rule, #c4c3bf)"/>
+  <text x="24" y="276" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">段階はコーチングの手がかり。評価・ランキングに使わない</text>
+  <text x="560" y="276" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-accent, #bf4520)">作例で今月の焦点</text>
+  <rect x="540" y="268" width="12" height="8" rx="2" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)"/>
+</svg>
