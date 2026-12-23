@@ -599,3 +599,8 @@
 | 2026-12-23 | The engineering manager's guide to AI coding agent adoption: 4 stages, what to measure, what not to | https://dev.to/entelligence-ai/the-engineering-managers-guide-to-ai-coding-agent-adoption-4-stages-what-to-measure-what-not-to-5gdm |
 | 2026-12-23 | Gate Tool Calls with Jev (Agent SDK) | https://openrouter.ai/docs/cookbook/building-agents/gate-tool-calls-with-jev-agent |
 | 2026-12-23 | Adopting Kiro for Spec-Driven Development on a Multi-Repo Brownfield Application | https://community.ibm.com/community/user/blogs/sayan-nandi/2026/05/15/adopting-kiro-for-spec-driven-development-on-a-mul |
+| 2026-12-24 | Agents write code faster than we can review it | https://extra.dev/blog/agents-write-code-faster-than-we-can-review-it |
+| 2026-12-24 | AI didn't replace the craft. It gave us room to think | https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/ |
+| 2026-12-24 | Jev for AI Agents: What We Learned Running It in Production | https://construct.computer/blog/jev-ai-agents/ |
+| 2026-12-24 | Can Copilot Fix Its Own Security Findings? Testing GitHub Agentic Autofix | https://dev.to/pwd9000/can-copilot-fix-its-own-security-findings-testing-github-agentic-autofix-351b |
+| 2026-12-24 | Why AI adoption stalls at half the team, and what moves it | https://viaro.net/blog/why-ai-adoption-stalls-at-half-the-team/ |
