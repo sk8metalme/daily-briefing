@@ -604,3 +604,8 @@
 | 2026-12-24 | Jev for AI Agents: What We Learned Running It in Production | https://construct.computer/blog/jev-ai-agents/ |
 | 2026-12-24 | Can Copilot Fix Its Own Security Findings? Testing GitHub Agentic Autofix | https://dev.to/pwd9000/can-copilot-fix-its-own-security-findings-testing-github-agentic-autofix-351b |
 | 2026-12-24 | Why AI adoption stalls at half the team, and what moves it | https://viaro.net/blog/why-ai-adoption-stalls-at-half-the-team/ |
+| 2026-12-25 | Claude Code Best Practices: Gates Beat Prompts (2026) | https://lucaberton.com/blog/claude-code-best-practices-anthropic-2026/ |
+| 2026-12-25 | Upgrade Evidence for Packages: Helping AI Agents Patch Safely | https://dev.to/samamderson/upgrade-evidence-for-packages-helping-ai-agents-patch-safely-3ao2 |
+| 2026-12-25 | TypeSafe's Jev in production: thresholds and two bugs | https://zeybek.dev/blog/typesafe-jev-in-production |
+| 2026-12-25 | How an AI SRE Agent Investigates, Fixes and Verifies Without Breaking Production | https://www.dave.io/blog/ai-sre-agent |
+| 2026-12-25 | Can agentic AI patch the internet? | https://www.redhat.com/en/technically-speaking/can-agentic-ai-patch-the-internet |

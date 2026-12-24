@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="gbp25-title gbp25-desc" font-family="Geist, 'Noto Sans JP', sans-serif">
+  <title id="gbp25-title">ソフトな指示からハードなゲートへのレイヤースタック</title>
+  <desc id="gbp25-desc">下から上へ、プロンプト、CLAUDE.md、スキルとコマンドのツール制限、settings.json の許可リスト、PreToolUse フック、テストと CI の順に積み、上ほどモデルの判断に依存せず fail closed になることを示す。境界線より上がゲート。</desc>
+  <rect x="0" y="0" width="720" height="320" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- gates (hard) -->
+  <rect x="24" y="24" width="480" height="40" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="40" y="49" font-size="14" fill="var(--fig-ink, #2d3142)">テスト / CI の必須チェック / headless の --json 判定</text>
+  <rect x="24" y="72" width="480" height="40" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="97" font-size="14" fill="var(--fig-ink, #2d3142)">PreToolUse フック（rm 拒否・保護パス・テスト前コミット禁止）</text>
+  <rect x="24" y="120" width="480" height="40" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="145" font-size="14" fill="var(--fig-ink, #2d3142)">.claude/settings.json の許可リスト / --allowedTools</text>
+
+  <!-- boundary -->
+  <line x1="24" y1="176" x2="504" y2="176" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="512" y="180" font-size="12" fill="var(--fig-muted, #6b6f80)">ここより上がゲート</text>
+
+  <!-- soft -->
+  <rect x="24" y="192" width="480" height="32" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="213" font-size="13" fill="var(--fig-muted, #6b6f80)">スキル / スラッシュコマンド（手順のパッケージ）</text>
+  <rect x="24" y="232" width="480" height="32" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="253" font-size="13" fill="var(--fig-muted, #6b6f80)">CLAUDE.md（オリエンテーション）</text>
+  <rect x="24" y="272" width="480" height="32" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="293" font-size="13" fill="var(--fig-muted, #6b6f80)">セッション中のプロンプト</text>
+
+  <!-- axis -->
+  <path d="M 616 300 V 32" fill="none" stroke="var(--fig-muted, #6b6f80)" stroke-width="1" marker-end="url(#gbp25-arrow)"/>
+  <text x="628" y="44" font-size="12" fill="var(--fig-ink, #2d3142)">fail closed</text>
+  <text x="628" y="296" font-size="12" fill="var(--fig-muted, #6b6f80)">無視されうる</text>
+
+  <defs>
+    <marker id="gbp25-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--fig-muted, #6b6f80)"/>
+    </marker>
+  </defs>
+</svg>
