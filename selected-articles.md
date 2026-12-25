@@ -609,3 +609,8 @@
 | 2026-12-25 | TypeSafe's Jev in production: thresholds and two bugs | https://zeybek.dev/blog/typesafe-jev-in-production |
 | 2026-12-25 | How an AI SRE Agent Investigates, Fixes and Verifies Without Breaking Production | https://www.dave.io/blog/ai-sre-agent |
 | 2026-12-25 | Can agentic AI patch the internet? | https://www.redhat.com/en/technically-speaking/can-agentic-ai-patch-the-internet |
+| 2026-12-26 | The agentic SDLC is here. Most orgs aren't ready | https://www.infoworld.com/article/4251048/the-agentic-sdlc-is-here-most-orgs-arent-ready.html |
+| 2026-12-26 | An Introduction to Spec-Driven Development | https://www.geico.com/techblog/an-introduction-to-spec-driven-development/ |
+| 2026-12-26 | Automate Lightwell updates with Mend Renovate | https://developers.redhat.com/articles/2026/11/20/automate-lightwell-updates-mend-renovate |
+| 2026-12-26 | How to Make Your Codebase Work for AI Coding Agents (Without Better Prompts) | https://dev.to/devansh365/how-to-make-your-codebase-work-for-ai-coding-agents-without-better-prompts-kcb |
+| 2026-12-26 | High-volume AI scoring with Jev and Pydantic Evals | https://pydantic.dev/articles/jev-evals |
