@@ -614,3 +614,8 @@
 | 2026-12-26 | Automate Lightwell updates with Mend Renovate | https://developers.redhat.com/articles/2026/11/20/automate-lightwell-updates-mend-renovate |
 | 2026-12-26 | How to Make Your Codebase Work for AI Coding Agents (Without Better Prompts) | https://dev.to/devansh365/how-to-make-your-codebase-work-for-ai-coding-agents-without-better-prompts-kcb |
 | 2026-12-26 | High-volume AI scoring with Jev and Pydantic Evals | https://pydantic.dev/articles/jev-evals |
+| 2026-12-27 | You still own the code your agent writes | https://webflow.com/blog/coding-agents-code-ownership |
+| 2026-12-27 | Why spec-driven development tools stop working, and what fixes each failure | https://entalpa.com/en/guides/why-spec-driven-development-tools-stop-working |
+| 2026-12-27 | An AI patch is a candidate, not proof the vulnerability is closed | https://www.baristalabs.io/blog/ai-security-patch-candidate-not-proof |
+| 2026-12-27 | Ten times the pull requests, one reviewer: the arithmetic of the agent era | https://prlens.dev/guides/ten-x-prs-one-x-reviewers |
+| 2026-12-27 | Building an Analytics Agent Harness with Jev | https://synehq.com/blog/building-an-analytics-agent-harness-with-jev/ |
