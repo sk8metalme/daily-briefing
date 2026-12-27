@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="aifirst28-title aifirst28-desc" font-family="Geist, 'Noto Sans JP', sans-serif">
+  <title id="aifirst28-title">AI 導入の3段階と生産性の単位（Thoughtworks）</title>
+  <desc id="aifirst28-desc">AI-assisted は個人の生産性、AI-enabled はチームの生産性、AI-first は組織の生産性を単位とする。段階が上がるほど既存プロセスの温存から再設計へ移る。AI-enabled から AI-first への移行には、人と AI の境界定義とリスク別の段階的自律モデルが必要で、ここが最大の壁になる。</desc>
+  <rect x="0" y="0" width="720" height="340" fill="var(--fig-paper, #ffffff)"/>
+
+  <text x="24" y="36" font-size="15" fill="var(--fig-ink, #2d3142)">AI 導入の3段階：段が上がるたびに「生産性の単位」が大きくなる</text>
+
+  <!-- step 1 -->
+  <rect x="24" y="204" width="208" height="72" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="232" font-size="14" fill="var(--fig-ink, #2d3142)">AI-assisted</text>
+  <text x="40" y="252" font-size="12" fill="var(--fig-muted, #6b6f80)">既存ワークフローを補助</text>
+  <text x="40" y="268" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">単位: 個人</text>
+
+  <!-- step 2 -->
+  <rect x="256" y="148" width="208" height="128" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="272" y="176" font-size="14" fill="var(--fig-ink, #2d3142)">AI-enabled</text>
+  <text x="272" y="196" font-size="12" fill="var(--fig-muted, #6b6f80)">プロセス・運用に組み込む</text>
+  <text x="272" y="212" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">単位: チーム</text>
+
+  <!-- step 3 -->
+  <rect x="488" y="92" width="208" height="184" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="504" y="120" font-size="14" fill="var(--fig-accent, #bf4520)">AI-first</text>
+  <text x="504" y="140" font-size="12" fill="var(--fig-muted, #6b6f80)">製品・プロセス・運営モデル</text>
+  <text x="504" y="156" font-size="12" fill="var(--fig-muted, #6b6f80)">を人+AI 前提で再設計</text>
+  <text x="504" y="172" font-size="11" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">単位: 組織</text>
+
+  <!-- wall marker between 2 and 3 -->
+  <path d="M 476 84 V 284" fill="none" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="476" y="72" text-anchor="middle" font-size="11" fill="var(--fig-ink, #2d3142)">境界定義＋段階的自律</text>
+
+  <!-- axis -->
+  <path d="M 24 296 H 696" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="24" y="316" font-size="11" fill="var(--fig-muted, #6b6f80)">既存プロセスを温存</text>
+  <text x="696" y="316" text-anchor="end" font-size="11" fill="var(--fig-muted, #6b6f80)">プロセスを再設計</text>
+  <text x="24" y="332" font-size="11" fill="var(--fig-muted, #6b6f80)">出典: Thoughtworks「Path to AI-first organization」（May Xu, 2026-09-23）</text>
+</svg>

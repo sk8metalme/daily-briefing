@@ -619,3 +619,8 @@
 | 2026-12-27 | An AI patch is a candidate, not proof the vulnerability is closed | https://www.baristalabs.io/blog/ai-security-patch-candidate-not-proof |
 | 2026-12-27 | Ten times the pull requests, one reviewer: the arithmetic of the agent era | https://prlens.dev/guides/ten-x-prs-one-x-reviewers |
 | 2026-12-27 | Building an Analytics Agent Harness with Jev | https://synehq.com/blog/building-an-analytics-agent-harness-with-jev/ |
+| 2026-12-28 | Agent pull requests are everywhere. Here's how to review them. | https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/ |
+| 2026-12-28 | What 104 Real Postmortems Taught My Agent That I Couldn't Have Written Myself | https://dev.to/kudikala_saikeerthika_672/what-104-real-postmortems-taught-my-agent-that-i-couldnt-have-written-myself-3n8j |
+| 2026-12-28 | I built an AI agent that fixes the code a dependency upgrade breaks | https://dev.to/ilmeedesilva/i-built-an-ai-agent-that-fixes-the-code-a-dependency-upgrade-breaks-2664 |
+| 2026-12-28 | Your guardrails are just untested classifiers - Part II: the self-policing Noul | https://untounium.dev/posts/the-self-policing-noul/ |
+| 2026-12-28 | Path to AI-first organization | https://www.thoughtworks.com/insights/articles/path-to-ai-first-organization |
