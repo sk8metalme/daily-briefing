@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img"
+     aria-labelledby="aifo-title aifo-desc">
+  <title id="aifo-title">AI ファースト化の段階と再編前の関門</title>
+  <desc id="aifo-desc">計測ベースライン、暗黙知の制度化、パイロットと指標比較を経てから、管理層のフラット化と少人数化に進む。再編の前に知識移転の関門を置く。</desc>
+
+  <rect x="0" y="0" width="720" height="320" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 基線 -->
+  <path d="M 40 248 H 680" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+
+  <!-- 段階1 -->
+  <rect x="40" y="184" width="140" height="64" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="110" y="208" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">計測ベースライン</text>
+  <text x="110" y="228" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">DORA を導入前に記録</text>
+
+  <!-- 段階2（関門・アクセント） -->
+  <rect x="196" y="152" width="148" height="96" rx="6"
+        fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="270" y="180" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">暗黙知の制度化</text>
+  <text x="270" y="200" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">ADR・構造化ランブック</text>
+  <text x="270" y="216" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">設計議論の記録</text>
+  <text x="270" y="236" text-anchor="middle" font-size="11"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-accent, #bf4520)">再編前の関門</text>
+
+  <!-- 段階3 -->
+  <rect x="360" y="120" width="148" height="128" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="434" y="148" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">パイロットと比較</text>
+  <text x="434" y="168" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">ツール統一</text>
+  <text x="434" y="184" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">3か月以上 同一指標</text>
+  <text x="434" y="200" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">チーム単位で評価</text>
+
+  <!-- 段階4 -->
+  <rect x="524" y="88" width="156" height="160" rx="6"
+        fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="602" y="116" text-anchor="middle" font-size="13"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">構造の変更</text>
+  <text x="602" y="136" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">管理範囲 1→2〜3 チーム</text>
+  <text x="602" y="152" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">AI オーケストレーター</text>
+  <text x="602" y="168" text-anchor="middle" font-size="11"
+        font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">ジュニア育成は維持</text>
+
+  <!-- 注釈: アンチパターン -->
+  <path d="M 344 72 H 602 V 88" fill="none" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M 344 72 V 152" fill="none" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="380" y="56" width="188" height="28" rx="2" fill="var(--fig-paper, #ffffff)"/>
+  <text x="474" y="76" text-anchor="middle" font-size="12"
+        font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">関門を飛ばすと例外対応力を失う</text>
+
+  <!-- 軸ラベル -->
+  <text x="40" y="276" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">先に行う</text>
+  <text x="680" y="276" text-anchor="end" font-size="11" font-family="'Geist Mono', monospace"
+        fill="var(--fig-muted, #6b6f80)">後に行う</text>
+  <text x="360" y="304" text-anchor="middle" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif"
+        fill="var(--fig-muted, #6b6f80)">高さ＝組織への影響の大きさ（定性的）。出典: codenote.net の5つの変化とアンチパターンを再構成</text>
+</svg>

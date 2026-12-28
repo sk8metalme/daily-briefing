@@ -624,3 +624,8 @@
 | 2026-12-28 | I built an AI agent that fixes the code a dependency upgrade breaks | https://dev.to/ilmeedesilva/i-built-an-ai-agent-that-fixes-the-code-a-dependency-upgrade-breaks-2664 |
 | 2026-12-28 | Your guardrails are just untested classifiers - Part II: the self-policing Noul | https://untounium.dev/posts/the-self-policing-noul/ |
 | 2026-12-28 | Path to AI-first organization | https://www.thoughtworks.com/insights/articles/path-to-ai-first-organization |
+| 2026-12-29 | Agentic AI Framework for Web Vulnerability Detection, Mitigation and Patching | https://odr.chalmers.se/bitstreams/ac776cf6-64ab-429a-aa7b-e0231e6db933/download |
+| 2026-12-29 | Build a Jev Judge | https://blog.dailydoseofds.com/p/build-a-jev-judge |
+| 2026-12-29 | The Runbook Is Already Lying to you. | https://dev.to/iyanu_david/the-runbook-is-already-lying-to-you-557o |
+| 2026-12-29 | Automate dependency upgrades (JetBrains Air) | https://www.jetbrains.com/help/air/automate-dependency-upgrades.html |
+| 2026-12-29 | Evolving into an AI-First Engineering Organization - 5 Structural Shifts Happening in 2026 and How to Replicate Them | https://codenote.net/en/posts/ai-first-engineering-org-evolution-2026/ |
