@@ -629,3 +629,8 @@
 | 2026-12-29 | The Runbook Is Already Lying to you. | https://dev.to/iyanu_david/the-runbook-is-already-lying-to-you-557o |
 | 2026-12-29 | Automate dependency upgrades (JetBrains Air) | https://www.jetbrains.com/help/air/automate-dependency-upgrades.html |
 | 2026-12-29 | Evolving into an AI-First Engineering Organization - 5 Structural Shifts Happening in 2026 and How to Replicate Them | https://codenote.net/en/posts/ai-first-engineering-org-evolution-2026/ |
+| 2026-12-30 | Enforce the Process, Not Just the Prompt: Three Lessons for AI-Assisted CI | https://dev.to/damogallagher/enforce-the-process-not-just-the-prompt-three-lessons-for-ai-assisted-ci-1bjn |
+| 2026-12-30 | Your coding agent turned CI green. Check what it turned off. | https://dev.to/mohakbajaj/your-coding-agent-turned-ci-green-check-what-it-turned-off-2kia |
+| 2026-12-30 | Beyond regex: Harvesting security logic with LLMs | https://developers.redhat.com/articles/2026/06/24/harvesting-security-logic-llm |
+| 2026-12-30 | Building an agentic engineering team: running AI coding agents in a real engineering org | https://www.krischase.com/blog/building-an-agentic-engineering-team |
+| 2026-12-30 | I Tried Adding Jev to LiteLLM's Guardrails | https://dev.classmethod.jp/en/articles/midosuji-tech-litellm-jev-guardrail/ |

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="krl-title krl-desc">
+  <title id="krl-title">エージェント PR の3層レビュー</title>
+  <desc id="krl-desc">自動チェック、別ブリーフの第2モデル、人間の承認の3層を下から積み上げ、機微領域ではシニアが承認する</desc>
+
+  <rect x="0" y="0" width="720" height="384" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 層3: 人間の承認 -->
+  <rect x="200" y="32" width="320" height="64" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="360" y="60" text-anchor="middle" font-size="15" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">層3 人間が必ず承認</text>
+  <text x="360" y="80" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">自己マージ禁止・テストを実装より先に読む</text>
+
+  <!-- 機微領域コールアウト -->
+  <path d="M 520 64 H 560" fill="none" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <rect x="560" y="40" width="144" height="48" rx="2" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="632" y="60" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">認証・決済・データ・</text>
+  <text x="632" y="76" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">インフラはシニア</text>
+
+  <!-- 層2: 第2モデル -->
+  <rect x="140" y="112" width="440" height="64" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="140" text-anchor="middle" font-size="15" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">層2 別のブリーフを持つ第2モデル</text>
+  <text x="360" y="160" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">仕様の受け入れ条件と差分を突き合わせる</text>
+
+  <!-- 層1: 自動チェック -->
+  <rect x="80" y="192" width="560" height="64" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="360" y="220" text-anchor="middle" font-size="15" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">層1 決定的な自動チェック</text>
+  <text x="360" y="240" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">types / lint / tests / build / secret scan</text>
+
+  <!-- 土台: 仕様とスキルファイル -->
+  <rect x="20" y="272" width="680" height="48" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="360" y="301" text-anchor="middle" font-size="14" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">土台: タスク仕様（受け入れ条件・禁止事項・作業証跡）とスキルファイル</text>
+
+  <text x="20" y="356" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">下の層ほど安く速い。上の層ほど人の判断が要り、通過件数が少ない</text>
+</svg>
