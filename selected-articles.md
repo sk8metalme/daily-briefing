@@ -634,3 +634,8 @@
 | 2026-12-30 | Beyond regex: Harvesting security logic with LLMs | https://developers.redhat.com/articles/2026/06/24/harvesting-security-logic-llm |
 | 2026-12-30 | Building an agentic engineering team: running AI coding agents in a real engineering org | https://www.krischase.com/blog/building-an-agentic-engineering-team |
 | 2026-12-30 | I Tried Adding Jev to LiteLLM's Guardrails | https://dev.classmethod.jp/en/articles/midosuji-tech-litellm-jev-guardrail/ |
+| 2026-12-31 | Inside an AI-native engineering organization | https://www.swarmia.com/blog/inside-an-ai-native-engineering-organization/ |
+| 2026-12-31 | agentic sre is where ai hype meets the pager | https://dev.to/pvgomes/agentic-sre-is-where-ai-hype-meets-the-pager-4acd |
+| 2026-12-31 | Fix SCA issues at scale in your terminal with Snyk Remediation Agent in the CLI | https://snyk.io/blog/snyk-remediation-agent-in-the-cli/ |
+| 2026-12-31 | Using TypeSafe's Jev for evals in Datadog Agent Observability | https://www.datadoghq.com/blog/jev-evals-agent-observability/ |
+| 2026-12-31 | Lessons from real-world failures using spec-driven development | https://nearform.com/insights/lessons-from-real-world-failures-using-spec-driven-development/ |

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="sre-title sre-desc">
+  <title id="sre-title">エージェント型 SRE の6段階成熟度と権限</title>
+  <desc id="sre-desc">読み取り専用の要約から始め、提案、人間承認付きの操作、限定的な自律緩和へと段階的に権限を広げる。段階1から一気に段階6へ飛ばない</desc>
+
+  <rect x="0" y="0" width="720" height="360" fill="var(--fig-paper, #ffffff)"/>
+
+  <!-- 権限帯の区切り（背景の帯） -->
+  <rect x="20" y="36" width="332" height="20" rx="2" fill="var(--fig-paper-2, #ecebe8)"/>
+  <text x="186" y="50" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">読み取り専用（観測）</text>
+  <rect x="360" y="36" width="160" height="20" rx="2" fill="var(--fig-paper-2, #ecebe8)"/>
+  <text x="440" y="50" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">提案のみ</text>
+  <rect x="528" y="36" width="172" height="20" rx="2" fill="var(--fig-paper-2, #ecebe8)"/>
+  <text x="614" y="50" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">変更を伴う操作</text>
+
+  <!-- 階段: 段階1〜6（下から上へ） -->
+  <rect x="20" y="248" width="104" height="64" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="72" y="272" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 1</text>
+  <text x="72" y="292" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">要約役</text>
+
+  <rect x="132" y="216" width="104" height="96" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="184" y="240" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 2</text>
+  <text x="184" y="260" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">時系列と</text>
+  <text x="184" y="278" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">証拠の整理</text>
+
+  <rect x="244" y="184" width="108" height="128" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="298" y="208" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 3</text>
+  <text x="298" y="228" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">Runbook</text>
+  <text x="298" y="246" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">案内役</text>
+
+  <rect x="360" y="152" width="160" height="160" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="440" y="176" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 4</text>
+  <text x="440" y="196" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">対処の推奨役</text>
+  <text x="440" y="216" text-anchor="middle" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">コマンドは起草のみ</text>
+
+  <rect x="528" y="120" width="84" height="192" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="570" y="144" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 5</text>
+  <text x="570" y="164" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">人間承認</text>
+  <text x="570" y="182" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">付き操作</text>
+
+  <rect x="620" y="88" width="80" height="224" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="660" y="112" text-anchor="middle" font-size="12" font-family="'Geist Mono', monospace" fill="var(--fig-muted, #6b6f80)">STAGE 6</text>
+  <text x="660" y="132" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">限定的</text>
+  <text x="660" y="150" text-anchor="middle" font-size="13" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">自律緩和</text>
+  <text x="660" y="170" text-anchor="middle" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">可逆・記録</text>
+  <text x="660" y="186" text-anchor="middle" font-size="11" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-muted, #6b6f80)">済みのみ</text>
+
+  <!-- 凡例 -->
+  <rect x="20" y="332" width="16" height="12" rx="2" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="44" y="342" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">最初に作るもの</text>
+  <rect x="180" y="332" width="16" height="12" rx="2" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-accent, #bf4520)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="204" y="342" font-size="12" font-family="Geist, 'Noto Sans JP', sans-serif" fill="var(--fig-ink, #2d3142)">信頼を積んだ後にだけ到達する段階（1から直行しない）</text>
+</svg>
