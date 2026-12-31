@@ -639,3 +639,8 @@
 | 2026-12-31 | Fix SCA issues at scale in your terminal with Snyk Remediation Agent in the CLI | https://snyk.io/blog/snyk-remediation-agent-in-the-cli/ |
 | 2026-12-31 | Using TypeSafe's Jev for evals in Datadog Agent Observability | https://www.datadoghq.com/blog/jev-evals-agent-observability/ |
 | 2026-12-31 | Lessons from real-world failures using spec-driven development | https://nearform.com/insights/lessons-from-real-world-failures-using-spec-driven-development/ |
+| 2027-01-01 | Letting an agent touch production | https://dev.to/zeybek/letting-an-agent-touch-production-3lpn |
+| 2027-01-01 | Per-CVE Reachability: Doing the Triage Without the Headcount | https://www.nullify.ai/blog/per-cve-reachability-doing-the-triage-without-the-headcount |
+| 2027-01-01 | Spec-driven development in reverse: write the code, keep the receipt | https://dev.to/yushman/spec-driven-development-in-reverse-write-the-code-keep-the-receipt-1kcp |
+| 2027-01-01 | Monorepo guidance for coding agents: scoping context, tests, and rules | https://flaviocopes.com/monorepo-guidance-for-agents/ |
+| 2027-01-01 | Can Jev replace your LLM judge? | https://mlflow.org/blog/jev-llm-judge |
