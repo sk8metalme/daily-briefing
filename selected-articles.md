@@ -644,3 +644,8 @@
 | 2027-01-01 | Spec-driven development in reverse: write the code, keep the receipt | https://dev.to/yushman/spec-driven-development-in-reverse-write-the-code-keep-the-receipt-1kcp |
 | 2027-01-01 | Monorepo guidance for coding agents: scoping context, tests, and rules | https://flaviocopes.com/monorepo-guidance-for-agents/ |
 | 2027-01-01 | Can Jev replace your LLM judge? | https://mlflow.org/blog/jev-llm-judge |
+| 2027-01-02 | Shorten the Review Line, Not the Review | https://wawand.co/blog/posts/shorten-the-review-line-not-the-review/ |
+| 2027-01-02 | Spec-Driven Development With AI Agents: The Loop, a Template, and How Teams Run It | https://aq.dev/guides/spec-driven-development-with-ai-agents/ |
+| 2027-01-02 | What we learned building 38 projects with Jev in 12 hours | https://gc.ai/blog/what-we-learned-building-38-projects-with-jev-in-12-hours |
+| 2027-01-02 | AI Automation for Secure Dependency Fixes | https://ortelius.io/blog/2026/04/01/ai-automation-for-secure-dependency-fixes/ |
+| 2027-01-02 | Running an Engineering Team With AI Agents: A Playbook | https://openvisio.io/blog/running-an-ai-agent-engineering-team |

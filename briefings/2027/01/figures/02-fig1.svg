@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Geist, 'Noto Sans JP', sans-serif">
+  <title id="ortelius-layers-title">Ortelius 依存関係修正エージェントの3層構造</title>
+  <desc id="ortelius-layers-desc">Sense 層が SBOM とデプロイ情報と OSV.dev を集め、Reason 層で LLM と決定的な制約解析が戦略を選び、Act 層で MCP ツールと Renovate が PR を作る。LLM はファイルを直接編集しない。</desc>
+  <rect x="0" y="0" width="640" height="360" fill="var(--fig-paper, #ffffff)"/>
+  <!-- Act -->
+  <rect x="40" y="28" width="440" height="84" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="56" y="56" font-size="15" fill="var(--fig-ink, #2d3142)" font-weight="600">Act（実行）</text>
+  <text x="56" y="80" font-size="12" fill="var(--fig-ink, #2d3142)">MCP ツール5種 → generate_renovate_config → run_local_renovate</text>
+  <text x="56" y="100" font-size="11" fill="var(--fig-muted, #6b6f80)" font-family="'Geist Mono', monospace">manifest + lockfile を更新した実 PR</text>
+  <!-- Boundary -->
+  <line x1="40" y1="128" x2="480" y2="128" stroke="var(--fig-accent, #bf4520)" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="160" y="120" width="200" height="16" fill="var(--fig-paper, #ffffff)"/>
+  <text x="260" y="132" font-size="11" text-anchor="middle" fill="var(--fig-accent, #bf4520)">MCP 境界：LLM は書かない</text>
+  <!-- Reason -->
+  <rect x="40" y="144" width="440" height="92" rx="6" fill="var(--fig-accent-tint, #f6e3dc)" stroke="var(--fig-accent, #bf4520)" stroke-width="1"/>
+  <text x="56" y="172" font-size="15" fill="var(--fig-ink, #2d3142)" font-weight="600">Reason（推論）</text>
+  <text x="56" y="196" font-size="12" fill="var(--fig-ink, #2d3142)">Qwen2.5-Coder-7B + Node.js（ReAct）が仮説を立てる</text>
+  <text x="56" y="216" font-size="12" fill="var(--fig-ink, #2d3142)">決定的な制約解析 → オーケストレータが戦略を最終決定</text>
+  <!-- Sense -->
+  <rect x="40" y="252" width="440" height="68" rx="6" fill="var(--fig-paper-2, #ecebe8)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="56" y="280" font-size="15" fill="var(--fig-ink, #2d3142)" font-weight="600">Sense（感知）</text>
+  <text x="56" y="304" font-size="12" fill="var(--fig-ink, #2d3142)">Digital Twin：SBOM・Helm・K8s ログ・OSV.dev</text>
+  <!-- strategies -->
+  <rect x="500" y="144" width="120" height="92" rx="6" fill="var(--fig-paper, #ffffff)" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="512" y="164" font-size="11" fill="var(--fig-muted, #6b6f80)">4つの戦略</text>
+  <text x="512" y="182" font-size="11" fill="var(--fig-ink, #2d3142)" font-family="'Geist Mono', monospace">update_transitive</text>
+  <text x="512" y="198" font-size="11" fill="var(--fig-ink, #2d3142)" font-family="'Geist Mono', monospace">bump_parent</text>
+  <text x="512" y="214" font-size="11" fill="var(--fig-ink, #2d3142)" font-family="'Geist Mono', monospace">override</text>
+  <text x="512" y="230" font-size="11" fill="var(--fig-ink, #2d3142)" font-family="'Geist Mono', monospace">no_action</text>
+  <line x1="480" y1="190" x2="500" y2="190" stroke="var(--fig-rule, #c4c3bf)" stroke-width="1"/>
+  <text x="40" y="344" font-size="11" fill="var(--fig-muted, #6b6f80)">下から上へ：感知 → 推論 → 実行。アクセントは推論層と MCP 境界のみ</text>
+</svg>
